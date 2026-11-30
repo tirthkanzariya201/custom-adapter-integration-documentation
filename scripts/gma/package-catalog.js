@@ -22,6 +22,9 @@ const ANDROID_GROUP = {
     admob: 'com.tapmind',
     'google-ad-manager': 'com.tapmind',
   },
+  'mediation-adapter-gma-next-gen-sdk': {
+    admob: 'com.tapmind',
+  },
 };
 
 const IOS_POD = {
