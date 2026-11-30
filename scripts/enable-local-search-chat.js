@@ -183,15 +183,14 @@ if (fs.existsSync(devJs)) {
   }
 }
 
-// 7) Apply docs.json redirects in local jamdesk dev
+// 7) Apply docs.json redirects + rewrites in local jamdesk dev
 const nextConfigPath = path.join(vendored, 'next.config.js');
 if (fs.existsSync(nextConfigPath)) {
   let src = read(nextConfigPath);
-  if (!src.includes('function docsRedirects')) {
-    const find = '/** @type {import(\'next\').NextConfig} */\nconst nextConfig = {';
-    const replace = `import fs from 'node:fs';
-import path from 'node:path';
-
+  if (!src.includes('function docsRewrites')) {
+    // Prefer upgrading an existing redirects-only patch.
+    if (src.includes('function docsRedirects') && !src.includes('function docsRewrites')) {
+      const oldHelpers = `/** Local jamdesk dev does not apply docs.json redirects. Read workspace or project docs.json. */
 function docsRedirects() {
   try {
     const candidates = [
@@ -216,7 +215,56 @@ function docsRedirects() {
       if (/[+()?]/.test(source) || /[+()?]/.test(destination)) continue;
       if (seen.has(source)) continue;
       seen.add(source);
-      rules.push({ source, destination, permanent: rule.permanent !== false });
+      rules.push({
+        source,
+        destination,
+        permanent: rule.permanent !== false,
+      });
+    }
+    return rules;
+  } catch {
+    return [];
+  }
+}`;
+      const newHelpers = `/** Local jamdesk dev does not apply docs.json redirects/rewrites. Read workspace or project docs.json. */
+function loadDocsJson() {
+  const candidates = [
+    path.join(process.cwd(), 'public', 'docs.json'),
+    path.join(process.cwd(), 'docs.json'),
+  ];
+  const docsPath = candidates.find((p) => fs.existsSync(p));
+  if (!docsPath) return null;
+  return JSON.parse(fs.readFileSync(docsPath, 'utf8'));
+}
+
+function normalizeRouteRule(rule) {
+  if (!rule || typeof rule.source !== 'string' || typeof rule.destination !== 'string') return null;
+  let source = rule.source.startsWith('/') ? rule.source : \`/\${rule.source}\`;
+  let destination = rule.destination.startsWith('/') ? rule.destination : \`/\${rule.destination}\`;
+  destination = destination.split('#')[0];
+  if (!destination || destination === source) return null;
+  if (source.endsWith('/*')) source = \`\${source.slice(0, -2)}/:path*\`;
+  else if (source.endsWith('*')) source = \`\${source.slice(0, -1)}:path*\`;
+  if (destination.endsWith('/*')) destination = \`\${destination.slice(0, -2)}/:path*\`;
+  else if (destination.endsWith('*')) destination = \`\${destination.slice(0, -1)}:path*\`;
+  if (/[+()?]/.test(source) || /[+()?]/.test(destination)) return null;
+  return { source, destination };
+}
+
+function docsRedirects() {
+  try {
+    const docs = loadDocsJson();
+    if (!docs) return [];
+    const seen = new Set();
+    const rules = [];
+    for (const rule of docs.redirects || []) {
+      const normalized = normalizeRouteRule(rule);
+      if (!normalized || seen.has(normalized.source)) continue;
+      seen.add(normalized.source);
+      rules.push({
+        ...normalized,
+        permanent: rule.permanent !== false,
+      });
     }
     return rules;
   } catch {
@@ -224,16 +272,51 @@ function docsRedirects() {
   }
 }
 
-/** @type {import('next').NextConfig} */
-const nextConfig = {
-  async redirects() {
-    return docsRedirects();
-  },`;
-    if (src.includes(find)) write(nextConfigPath, src.replace(find, replace));
-    else console.warn('next.config.js pattern not found — local redirects not patched');
+function docsRewrites() {
+  try {
+    const docs = loadDocsJson();
+    if (!docs) return [];
+    const seen = new Set();
+    const rules = [];
+    for (const rule of docs.rewrites || []) {
+      const normalized = normalizeRouteRule(rule);
+      if (!normalized || seen.has(normalized.source)) continue;
+      seen.add(normalized.source);
+      rules.push(normalized);
+    }
+    return rules;
+  } catch {
+    return [];
+  }
+}`;
+      if (src.includes(oldHelpers)) {
+        src = src.replace(oldHelpers, newHelpers);
+      }
+      if (src.includes(`async rewrites() {
+    return [
+      { source: '/images/:path*', destination: '/_jd/images/:path*' },`)) {
+        src = src.replace(
+          `async rewrites() {
+    return [
+      { source: '/images/:path*', destination: '/_jd/images/:path*' },`,
+          `async rewrites() {
+    return [
+      ...docsRewrites(),
+      { source: '/images/:path*', destination: '/_jd/images/:path*' },`,
+        );
+      }
+      write(nextConfigPath, src);
+    } else {
+      console.warn('next.config.js redirects patch shape changed — rewrites not upgraded');
+    }
   } else {
     console.log('already patched', path.relative(root, nextConfigPath));
   }
 }
+
+// 8b/8c) Sidebar + tab active matching for URL-only AdMob child pages are
+// maintained in vendored Sidebar.tsx / navigation-resolver.ts (copied into the
+// jamdesk workspace on `npm run dev`). Keep those files in sync when changing
+// active-state behavior for /admob/liftoff.
 
 console.log('Local Search + Ask AI patches applied.');
