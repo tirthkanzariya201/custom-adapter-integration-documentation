@@ -1,0 +1,46 @@
+---
+title: LiftOFF
+---
+
+## Prerequisites
+
+*Performed by: Developer*
+
+* Complete the [Native Android AdMob](/mediation-adapter-gma-sdk/android/admob) guide first. LiftOFF demand runs through that adapter. There is no separate LiftOFF mediation path or load API.
+* See the [Compatibility Matrix](/reference/compatibility-matrix) for the minimum Android and compile SDK versions for the AdMob package.
+
+## Enable LiftOFF demand
+
+*Performed by: Developer*
+
+Add the LiftOFF SDK dependency to your app's `build.gradle` (Module: app):
+
+```
+dependencies {
+    implementation("com.vungle:vungle-ads:7.7.9")
+}
+```
+
+Then add your LiftOFF App ID to the `<application>` section of your app's `AndroidManifest.xml`:
+
+```
+<meta-data
+    android:name="tampmind.sdk.liftoff.key"
+    android:value="Provided by your account manager" />
+```
+
+Use the App ID provided by your account manager. The manifest key must be spelled exactly as shown. The SDK reads this value when initializing LiftOFF. Without a valid app ID or the LiftOFF SDK dependency, LiftOFF demand may not initialize.
+
+## Verify integration
+
+*Performed by: Developer*
+
+Use the same steps as [Native Android AdMob](/mediation-adapter-gma-sdk/android/admob#verify-integration). Request ads through AdMob mediation as usual. LiftOFF competes as demand inside the TapMind AdMob adapter when it is eligible.
+
+## Troubleshooting
+
+*Performed by: Developer*
+
+* Confirm `com.vungle:vungle-ads:7.7.9` is in your app module dependencies.
+* Confirm the manifest `meta-data` name is exactly `tampmind.sdk.liftoff.key` and the value is the App ID provided by your account manager.
+* For adapter and mediation issues, see [Native Android AdMob](/mediation-adapter-gma-sdk/android/admob#troubleshooting) and [Troubleshooting](/reference/troubleshooting).

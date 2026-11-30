@@ -236,4 +236,53 @@ const nextConfig = {
   }
 }
 
+// 8) Copy page: reject Jamdesk "Building Your Site" HTML so we never clipboard
+// the compile splash as if it were markdown (local `jamdesk dev` only).
+replaceOnce(
+  path.join(vendored, 'components', 'AIActionsMenu.tsx'),
+  `      if (supportsClipboardItem) {
+        const blobPromise = fetch(mdRelativePath)
+          .then(res => {
+            if (!res.ok) throw new Error(\`Failed to fetch: \${res.status}\`);
+            return res.text();
+          })
+          .then(text => new Blob([text], { type: 'text/plain' }));
+
+        await navigator.clipboard.write([
+          new ClipboardItem({ 'text/plain': blobPromise }),
+        ]);
+      } else {
+        const res = await fetch(mdRelativePath);
+        if (!res.ok) throw new Error(\`Failed to fetch: \${res.status}\`);
+        const text = await res.text();
+        await navigator.clipboard.writeText(text);
+      }`,
+  `      const assertMarkdownExport = (text: string, contentType: string | null) => {
+        const ct = (contentType || '').toLowerCase();
+        const head = text.trimStart().slice(0, 32).toLowerCase();
+        if (ct.includes('text/html') || head.startsWith('<!doctype') || head.startsWith('<html')) {
+          throw new Error('Markdown export unavailable');
+        }
+        return text;
+      }; ${MARK}
+
+      if (supportsClipboardItem) {
+        const blobPromise = fetch(mdRelativePath)
+          .then(async res => {
+            if (!res.ok) throw new Error(\`Failed to fetch: \${res.status}\`);
+            const text = assertMarkdownExport(await res.text(), res.headers.get('content-type'));
+            return new Blob([text], { type: 'text/plain' });
+          });
+
+        await navigator.clipboard.write([
+          new ClipboardItem({ 'text/plain': blobPromise }),
+        ]);
+      } else {
+        const res = await fetch(mdRelativePath);
+        if (!res.ok) throw new Error(\`Failed to fetch: \${res.status}\`);
+        const text = assertMarkdownExport(await res.text(), res.headers.get('content-type'));
+        await navigator.clipboard.writeText(text);
+      }`,
+);
+
 console.log('Local Search + Ask AI patches applied.');

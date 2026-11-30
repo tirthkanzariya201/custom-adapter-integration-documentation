@@ -1545,6 +1545,21 @@
         ]
       },
       {
+        "tab": "Demand",
+        "icon": "bullseye",
+        "groups": [
+          {
+            "group": "Demand partners",
+            "pages": [
+              {
+                "page": "demand/liftoff",
+                "title": "LiftOFF"
+              }
+            ]
+          }
+        ]
+      },
+      {
         "tab": "SDK changelog",
         "icon": "clock",
         "groups": [
