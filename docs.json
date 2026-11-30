@@ -30,6 +30,9 @@
       "href": "https://platform.tapmind.io/"
     }
   },
+  "styling": {
+    "js": "/nav-admob-liftoff.js"
+  },
   "redirects": [
     {
       "source": "/Liftoff",
@@ -927,6 +930,10 @@
                     "title": "AdMob"
                   },
                   {
+                    "page": "mediation-adapter-gma-sdk/android/admob/liftoff",
+                    "title": "LiftOFF"
+                  },
+                  {
                     "page": "changelog/gma-sdk/android/admob",
                     "title": "Changelog"
                   }
@@ -1061,16 +1068,6 @@
               }
             ],
             "searchable": true
-          },
-          {
-            "group": "AdMob",
-            "hidden": true,
-            "pages": [
-              {
-                "page": "mediation-adapter-gma-sdk/android/admob/liftoff",
-                "title": "LiftOFF"
-              }
-            ]
           }
         ]
       },
