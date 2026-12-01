@@ -743,3 +743,9 @@ article table:not(.package-registry-table) td code,
   margin-bottom: 0.55rem !important;
 }
 
+/* URL-only LiftOFF guide: keep it out of the sidebar UI (nav entry still
+   exists so Jamdesk expands AdMob and activates Native Android). */
+.sidebar-nav-groups a[href$="/admob/liftoff"] {
+  display: none !important;
+}
+

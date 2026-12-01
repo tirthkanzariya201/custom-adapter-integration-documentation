@@ -30,15 +30,43 @@
       "href": "https://platform.tapmind.io/"
     }
   },
+  "styling": {
+    "js": "/nav-admob-liftoff.js"
+  },
   "redirects": [
     {
+      "source": "/Liftoff",
+      "destination": "/mediation-adapter-gma-sdk/android/admob/liftoff",
+      "permanent": false
+    },
+    {
+      "source": "/liftoff",
+      "destination": "/mediation-adapter-gma-sdk/android/admob/liftoff",
+      "permanent": false
+    },
+    {
+      "source": "/mediation-adapter-gma-sdk/android/Liftoff",
+      "destination": "/mediation-adapter-gma-sdk/android/admob/liftoff",
+      "permanent": false
+    },
+    {
+      "source": "/mediation-adapter-gma-sdk/android/admob",
+      "destination": "/mediation-adapter-gma-sdk/android/admob/index",
+      "permanent": false
+    },
+    {
+      "source": "/mediation-adapter-gma-sdk/android/admob-liftoff",
+      "destination": "/mediation-adapter-gma-sdk/android/admob/liftoff",
+      "permanent": false
+    },
+    {
       "source": "/mediation-adapter-gma-sdk/android/admob/V4",
-      "destination": "/mediation-adapter-gma-sdk/android/admob",
+      "destination": "/mediation-adapter-gma-sdk/android/admob/index",
       "permanent": false
     },
     {
       "source": "/mediation-adapter-gma-sdk/android/admob-v4",
-      "destination": "/mediation-adapter-gma-sdk/android/admob",
+      "destination": "/mediation-adapter-gma-sdk/android/admob/index",
       "permanent": false
     },
     {
@@ -49,11 +77,6 @@
     {
       "source": "/mediation-adapter-gma-sdk/android/google-ad-manager-v4",
       "destination": "/mediation-adapter-gma-sdk/android/google-ad-manager",
-      "permanent": false
-    },
-    {
-      "source": "/mediation-adapter-gma-sdk/android/admob/index",
-      "destination": "/mediation-adapter-gma-sdk/android/admob",
       "permanent": false
     },
     {
@@ -903,8 +926,12 @@
                 "expanded": false,
                 "pages": [
                   {
-                    "page": "mediation-adapter-gma-sdk/android/admob",
+                    "page": "mediation-adapter-gma-sdk/android/admob/index",
                     "title": "AdMob"
+                  },
+                  {
+                    "page": "mediation-adapter-gma-sdk/android/admob/liftoff",
+                    "title": "LiftOFF"
                   },
                   {
                     "page": "changelog/gma-sdk/android/admob",
@@ -1036,7 +1063,7 @@
             "hidden": true,
             "pages": [
               {
-                "page": "mediation-adapter-gma-sdk/android/admob",
+                "page": "mediation-adapter-gma-sdk/android/admob/index",
                 "title": "AdMob"
               }
             ],
