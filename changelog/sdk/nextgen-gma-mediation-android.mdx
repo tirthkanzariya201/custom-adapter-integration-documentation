@@ -2,50 +2,8 @@
 title: Changelog - Android SDK (GMA Next-Gen)
 description: >-
   The Android SDK (GMA Next-Gen) changelog covers every release from 1.0.0 to
-  4.1.0, with dated entries for added features, changes, and fixes.
+  2.0.8, with dated entries for added features, changes, and fixes.
 ---
-
-<Update label="December 1, 2026">
-
-<p className="cl-version" id="version-410">4.1.0</p>
-
-<p className="cl-kind cl-changed">Action required</p>
-
-- Replace the dependency. Remove this line:
-
-```
-io.github.tapmind-tech:tapmindsdk
-```
-
-- Add:
-
-```
-implementation("com.tapmind:tapmindsdk:4.1.0")
-```
-
-- If your code reads TapMind's `BuildConfig`, import `com.tapmind.sdk.BuildConfig` instead of `com.tapminds.BuildConfig`.
-
-<p className="cl-kind cl-added">Added</p>
-
-- Consent: TapMind reads and honors the TCF, GPP and US Privacy signals saved by your consent tool (CMP), and your Google Mobile Ads privacy settings.
-- Remote pause: TapMind can pause its own ads for your whole app, or for one placement, without an app update. While paused, TapMind ads are not served and mediation moves on to your next ad source.
-- Ads that are loaded but never shown are released automatically, which reduces memory use.
-
-<p className="cl-kind cl-changed">Changed</p>
-
-- TapMind now serves ads on Android 7.0 (API 24) and higher. You do not need to change your app's minSdk. On phones below Android 7.0, mediation fills from your other ad sources.
-- Updated libraries that come with the SDK: Retrofit 2.11.0 to 3.0.0, and Gson 2.13.1 to 2.14.0. If your app also uses either library, check that it works with the new version.
-
-<p className="cl-kind cl-fixed">Fixed</p>
-
-- TapMind no longer overwrites the ad request settings your app gives Google, such as child-directed and under-age-of-consent tags, the ad content rating limit and test devices.
-- When several ads were requested at the same time, an ad loaded for one ad format could be served to a request for another format. Each request now gets the ad that matches it.
-- Ad callbacks that were missing are now delivered.
-- Rewarded ads: the reward was granted as soon as the ad was shown, even if the user closed it early. It is now granted only after the video is completed. The impression is still reported when the ad is shown.
-- Native ads: clicks and audio mute/unmute did not work. Both now work. The AdChoices icon is also fixed.
-- Banner and native ads no longer load for screens that are already closed.
-
-</Update>
 
 <Update label="November 2, 2026">
 
@@ -70,7 +28,7 @@ implementation("com.tapmind:tapmindsdk:4.1.0")
 
 </Update>
 
-<Update label="August 5, 2026">
+<Update label="August 5, 2026 - 2.0.6">
 
 <p className="cl-version" id="version-206">2.0.6</p>
 
@@ -80,7 +38,7 @@ implementation("com.tapmind:tapmindsdk:4.1.0")
 
 </Update>
 
-<Update label="August 5, 2026">
+<Update label="August 5, 2026 - 2.0.5">
 
 <p className="cl-version" id="version-205">2.0.5</p>
 
@@ -90,7 +48,7 @@ implementation("com.tapmind:tapmindsdk:4.1.0")
 
 </Update>
 
-<Update label="August 5, 2026">
+<Update label="August 5, 2026 - 2.0.4">
 
 <p className="cl-version" id="version-204">2.0.4</p>
 
@@ -110,7 +68,7 @@ implementation("com.tapmind:tapmindsdk:4.1.0")
 
 </Update>
 
-<Update label="June 15, 2026">
+<Update label="June 15, 2026 - 2.0.2">
 
 <p className="cl-version" id="version-202">2.0.2</p>
 
@@ -120,7 +78,7 @@ implementation("com.tapmind:tapmindsdk:4.1.0")
 
 </Update>
 
-<Update label="June 15, 2026">
+<Update label="June 15, 2026 - 2.0.1">
 
 <p className="cl-version" id="version-201">2.0.1</p>
 
@@ -130,7 +88,7 @@ implementation("com.tapmind:tapmindsdk:4.1.0")
 
 </Update>
 
-<Update label="June 15, 2026">
+<Update label="June 15, 2026 - 2.0.0">
 
 <p className="cl-version" id="version-200">2.0.0</p>
 
@@ -140,7 +98,7 @@ implementation("com.tapmind:tapmindsdk:4.1.0")
 
 </Update>
 
-<Update label="June 15, 2026">
+<Update label="June 15, 2026 - 1.0.3">
 
 <p className="cl-version" id="version-103">1.0.3</p>
 
@@ -150,7 +108,7 @@ implementation("com.tapmind:tapmindsdk:4.1.0")
 
 </Update>
 
-<Update label="June 15, 2026">
+<Update label="June 15, 2026 - 1.0.2">
 
 <p className="cl-version" id="version-102">1.0.2</p>
 

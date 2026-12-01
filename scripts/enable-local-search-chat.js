@@ -251,6 +251,12 @@ function normalizeRouteRule(rule) {
   return { source, destination };
 }
 
+// Turbopack strips trailing /index from the browser URL. A docs.json redirect
+// of /admob -> /admob/index then loops with that strip. Use a rewrite instead.
+function isIndexParentRule(rule) {
+  return Boolean(rule && rule.destination === \`\${rule.source}/index\`);
+}
+
 function docsRedirects() {
   try {
     const docs = loadDocsJson();
@@ -259,7 +265,7 @@ function docsRedirects() {
     const rules = [];
     for (const rule of docs.redirects || []) {
       const normalized = normalizeRouteRule(rule);
-      if (!normalized || seen.has(normalized.source)) continue;
+      if (!normalized || seen.has(normalized.source) || isIndexParentRule(normalized)) continue;
       seen.add(normalized.source);
       rules.push({
         ...normalized,
@@ -276,15 +282,24 @@ function docsRewrites() {
   try {
     const docs = loadDocsJson();
     if (!docs) return [];
-    const seen = new Set();
-    const rules = [];
+    const fromRewrites = [];
+    const fromIndexParents = [];
     for (const rule of docs.rewrites || []) {
       const normalized = normalizeRouteRule(rule);
-      if (!normalized || seen.has(normalized.source)) continue;
-      seen.add(normalized.source);
-      rules.push(normalized);
+      if (normalized) fromRewrites.push(normalized);
     }
-    return rules;
+    for (const rule of docs.redirects || []) {
+      const normalized = normalizeRouteRule(rule);
+      if (normalized && isIndexParentRule(normalized)) fromIndexParents.push(normalized);
+    }
+    const out = [];
+    const seen = new Set();
+    for (const normalized of [...fromRewrites, ...fromIndexParents]) {
+      if (seen.has(normalized.source)) continue;
+      seen.add(normalized.source);
+      out.push(normalized);
+    }
+    return out;
   } catch {
     return [];
   }

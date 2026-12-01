@@ -1576,7 +1576,7 @@
         "icon": "clock",
         "groups": [
           {
-            "group": "Android SDK (GMA)",
+            "group": "Android SDK",
             "expanded": false,
             "pages": [
               {
