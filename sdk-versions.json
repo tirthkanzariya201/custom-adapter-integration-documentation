@@ -4,7 +4,7 @@
     "native-android": {
       "admob": "1.4.0.1.0",
       "google-ad-manager": "3.4.0.1.0",
-      "applovin-max": "3.0.0",
+      "applovin-max": "3.0.1",
       "levelplay": "2.1.21"
     },
     "native-ios": {
