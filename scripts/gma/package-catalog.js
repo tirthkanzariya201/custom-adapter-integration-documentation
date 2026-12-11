@@ -10,7 +10,7 @@ const ANDROID_ARTIFACT = {
     levelplay: 'customadapter-ironsource',
   },
   'mediation-adapter-gma-next-gen-sdk': {
-    admob: 'customadapter-admob-nextgen',
+    admob: 'tapmindsdk-adapter-admob-ng',
     'google-ad-manager': 'customadapter-gam-nextgen',
     'applovin-max': 'customadapter-applovin-nextgen',
     levelplay: 'customadapter-ironsource-nextgen',
