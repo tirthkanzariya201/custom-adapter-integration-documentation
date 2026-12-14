@@ -58,7 +58,7 @@ const REGISTRY = {
       ios: 'TapMindMediationAdapterAdmob',
     },
     'applovin-max': {
-      android: 'com.tapmind.tech.TapMindMediationAdapterApplovin',
+      android: 'com.tapmind.mediation.TapMindApplovinAdapter',
       ios: 'TapMindMediationAdapterApplovin',
     },
     levelplay: { networkKey: NETWORK_KEY },
