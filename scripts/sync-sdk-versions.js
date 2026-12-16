@@ -172,7 +172,7 @@ function syncGoogleDeps() {
     );
   }
 
-  for (const m of ['admob', 'google-ad-manager', 'levelplay']) {
+  for (const m of ['admob', 'google-ad-manager', 'applovin-max', 'levelplay']) {
     bumpGoogle(
       `mediation-adapter-gma-next-gen-sdk/android/${m}.mdx`,
       /ads-mobile-sdk:[0-9.]+/g,
@@ -198,6 +198,10 @@ function syncGoogleDeps() {
   );
   matrix = matrix.replace(
     /(GMA Next-Gen SDK \*\*)[0-9.]+(\*\* or higher)/,
+    `$1${nextgen}$2`,
+  );
+  matrix = matrix.replace(
+    /(GMA Next-Gen SDK )[0-9.]+( or higher)/,
     `$1${nextgen}$2`,
   );
   track(matrixRel, writeIfChanged(matrixRel, matrix, prevMatrix));

@@ -361,7 +361,7 @@ Open the `build.gradle` (Module: app) file and add:
 
 ```
 dependencies {
-    implementation("io.github.tapmind-tech:customadapter-applovin:3.0.0")
+    implementation("com.tapmind:tapmindsdk-adapter-applovin:5.4.1.0.1")
     implementation("com.google.android.gms:play-services-ads:25.0.0")
 }
 ```
@@ -414,7 +414,7 @@ Release notes for AppLovin MAX on Native Android (GMA SDK). New entries are adde
 
 | Package | Version |
 | --- | --- |
-| `io.github.tapmind-tech:customadapter-applovin` | 3.0.0 |
+| `com.tapmind:tapmindsdk-adapter-applovin` | 5.4.1.0.1 |
 
 Install and dashboard setup are on the [AppLovin MAX guide](/mediation-adapter-gma-sdk/android/applovin-max).
 
@@ -453,7 +453,7 @@ Open the `build.gradle` (Module: app) file and add:
 
 ```
 dependencies {
-    implementation("io.github.tapmind-tech:customadapter-ironsource:2.1.21")
+    implementation("com.tapmind:tapmindsdk-adapter-levelplay:7.4.1.0.0")
     implementation("com.google.android.gms:play-services-ads:25.0.0")
 }
 ```
@@ -506,7 +506,7 @@ Release notes for Unity LevelPlay on Native Android (GMA SDK). New entries are a
 
 | Package | Version |
 | --- | --- |
-| `io.github.tapmind-tech:customadapter-ironsource` | 2.1.21 |
+| `com.tapmind:tapmindsdk-adapter-levelplay` | 7.4.1.0.0 |
 
 Install and dashboard setup are on the [Unity LevelPlay guide](/mediation-adapter-gma-sdk/android/levelplay).
 
@@ -3935,7 +3935,7 @@ React NativeAppLovin MAXcom.tapmind.mediation.TapMindApplovinAdapterTapMindApplo
 React NativeUnity LevelPlay15c11cb1d15c11cb1d
 UnityAdMobcom.tapmind.mediation.TapMindAdmobAdapterTapMindMediationAdapterAdmob
 UnityGoogle Ad Managercom.tapmind.mediation.TapMindAdmobAdapterTapMindMediationAdapterAdmob
-UnityAppLovin MAXcom.tapmind.tech.TapMindMediationAdapterApplovinTapMindMediationAdapterApplovin
+UnityAppLovin MAXcom.tapmind.mediation.TapMindApplovinAdapterTapMindMediationAdapterApplovin
 UnityUnity LevelPlay15c11cb1d15c11cb1d
 CocosAdMobcom.tapmind.tech.TapMindMediationAdapterAdmobTapMindMediationAdapterAdmob
 CocosGoogle Ad Managercom.tapmind.tech.TapMindMediationAdapterAdmobTapMindMediationAdapterAdmob
@@ -3979,9 +3979,9 @@ IDProductWrapperPlatformMediationPackage NameCore SDK VersionAdapter VersionFram
 2GMANativeiOSAdMobGMA-Native-iOS-AdMob3.0.73.0.2Available
 3GMANativeAndroidGoogle Ad ManagerGMA-Native-Android-GAM3.0.53.0.1Available
 4GMANativeiOSGoogle Ad ManagerGMA-Native-iOS-GAM3.0.73.0.2Available
-5GMANativeAndroidAppLovin MAXGMA-Native-Android-AppLovinMAX3.0.53.0.0Available
+5GMANativeAndroidAppLovin MAXGMA-Native-Android-AppLovinMAX4.1.05.4.1.0.1Available
 6GMANativeiOSAppLovin MAXGMA-Native-iOS-AppLovinMAX3.0.53.0.2Available
-7GMANativeAndroidUnity LevelPlayGMA-Native-Android-LevelPlay3.0.52.1.21Available
+7GMANativeAndroidUnity LevelPlayGMA-Native-Android-LevelPlay4.1.07.4.1.0.0Available
 8GMANativeiOSUnity LevelPlayGMA-Native-iOS-LevelPlay3.0.52.1.13Available
 9GMAFlutterAndroidAdMobGMA-Flutter-Android-AdMob9.1.0.0Available
 10GMAFlutteriOSAdMobGMA-Flutter-iOS-AdMob10.1.0.0Available

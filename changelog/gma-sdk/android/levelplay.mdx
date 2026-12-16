@@ -1,9 +1,56 @@
 ---
 title: Changelog - Unity LevelPlay - Native Android
 description: >-
-  Track every Unity LevelPlay Native Android SDK release from 2.1.11 to 2.1.21,
-  with fixes, additions, and core SDK links for each version.
+  Track every Unity LevelPlay Native Android adapter release from 2.1.11
+  through 7.4.1.0.0, with added, changed, and fixed notes.
 ---
+
+<Update label="December 14, 2026">
+
+<p className="cl-version" id="version-74100">7.4.1.0.0</p>
+
+Includes TapMind SDK [4.1.0](/changelog/sdk/gma-mediation-android#version-410). Requires Google Mobile Ads SDK 25.0.0 or higher.
+
+<p className="cl-kind cl-changed">Action required</p>
+
+- Replace the dependency. Remove these lines:
+
+```
+io.github.tapmind-tech:customadapter-ironsource
+io.github.tapmind-tech:tapmindsdk
+```
+
+- Add:
+
+```
+implementation("com.tapmind:tapmindsdk-adapter-levelplay:7.4.1.0.0")
+```
+
+- Update every TapMind instance in Unity LevelPlay. Its placement code must now be set, and the TapMind network must include your publisher ID. Your TapMind account manager provides these values. Ad requests fail if the placement code is missing.
+
+- If your code reads TapMind's `BuildConfig`, import `com.tapmind.sdk.BuildConfig` instead of `com.tapminds.BuildConfig`.
+
+<p className="cl-kind cl-added">Added</p>
+
+- Consent: TapMind reads and honors the TCF, GPP and US Privacy signals saved by your consent tool (CMP), and your Unity LevelPlay privacy settings.
+- Remote pause: TapMind can pause its own ads for your whole app, or for one placement, without an app update. While paused, TapMind ads are not served and Unity LevelPlay moves on to your next ad source.
+- Ads that are loaded but never shown are released automatically, which reduces memory use.
+
+<p className="cl-kind cl-changed">Changed</p>
+
+- TapMind now serves ads on Android 7.0 (API 24) and higher. You do not need to change your app's minSdk. On phones below Android 7.0, Unity LevelPlay fills from your other ad sources.
+- Updated libraries that come with the SDK: Retrofit 2.11.0 to 3.0.0, and Gson 2.13.1 to 2.14.0. If your app also uses either library, check that it works with the new version.
+
+<p className="cl-kind cl-fixed">Fixed</p>
+
+- TapMind no longer overwrites the ad request settings your app gives Google, such as child-directed and under-age-of-consent tags, the ad content rating limit and test devices.
+- When several ads were requested at the same time, an ad loaded for one ad format could be served to a request for another format. Each request now gets the ad that matches it.
+- Ad callbacks that were missing are now delivered.
+- Rewarded ads: the reward was granted as soon as the ad was shown, even if the user closed it early. It is now granted only after the video is completed. The impression is still reported when the ad is shown.
+- Native ads: clicks and audio mute/unmute did not work. Both now work. The AdChoices icon is also fixed.
+- Banner and native ads no longer load for screens that are already closed.
+
+</Update>
 
 <Update label="October 2, 2026">
 
