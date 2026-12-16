@@ -36,27 +36,27 @@
   "redirects": [
     {
       "source": "/Liftoff",
-      "destination": "/mediation-adapter-gma-sdk/android/admob/liftoff",
+      "destination": "/demand/liftoff",
       "permanent": false
     },
     {
       "source": "/liftoff",
-      "destination": "/mediation-adapter-gma-sdk/android/admob/liftoff",
+      "destination": "/demand/liftoff",
       "permanent": false
     },
     {
       "source": "/mediation-adapter-gma-sdk/android/Liftoff",
-      "destination": "/mediation-adapter-gma-sdk/android/admob/liftoff",
+      "destination": "/demand/liftoff",
+      "permanent": false
+    },
+    {
+      "source": "/mediation-adapter-gma-sdk/android/admob-liftoff",
+      "destination": "/demand/liftoff",
       "permanent": false
     },
     {
       "source": "/mediation-adapter-gma-sdk/android/admob",
       "destination": "/mediation-adapter-gma-sdk/android/admob/index",
-      "permanent": false
-    },
-    {
-      "source": "/mediation-adapter-gma-sdk/android/admob-liftoff",
-      "destination": "/mediation-adapter-gma-sdk/android/admob/liftoff",
       "permanent": false
     },
     {
