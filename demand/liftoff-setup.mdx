@@ -1,0 +1,37 @@
+---
+title: Set Up Liftoff (Vungle) Demand in TapMind
+description: >-
+  Configure Liftoff bidding in TapMind.
+---
+
+Keep using the platform integration guide for SDK installation:
+
+* [Android integration guide](/demand/liftoff)
+
+## Overview
+
+To connect Liftoff to TapMind, you need the Liftoff App ID provided by your account manager. You do not need to create it.
+
+TapMind collects Liftoff bid tokens for you. Do not fetch them in your app code.
+
+## Step 1. Get the Liftoff App ID
+
+Ask your TapMind account manager to turn on Liftoff for your app. Your account manager provides the Liftoff App ID.
+
+<Warning>
+If your app already uses Liftoff as an ad source anywhere else, you can't use it through TapMind until you remove it.
+</Warning>
+
+## Step 2. Remove Liftoff from other platforms
+
+In AdMob, Google Ad Manager, AppLovin MAX, Unity LevelPlay, or any other mediation platform, turn off Liftoff as an ad source for both bidding and waterfall.
+
+## Step 3. Finish app integration
+
+Follow the [Android integration guide](/demand/liftoff).
+
+## Mapping reference
+
+| Liftoff value | Where it goes | Scope |
+| --- | --- | --- |
+| Liftoff App ID provided by your account manager | `tapmind.sdk.liftoff.key` in your app manifest | App |
