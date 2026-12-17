@@ -16,7 +16,7 @@ const {
   WRAPPER_FOLDER,
 } = require('./gma/package-catalog');
 
-const rootDir = path.resolve(__dirname, '..');
+const rootDir = path.resolve(__dirname, '..', 'v4') // docs version this script updates; v3 is edited by hand;
 const versions = loadSdkVersions();
 
 function read(rel) {

@@ -30,861 +30,909 @@
       "href": "https://platform.tapmind.io/"
     }
   },
+  "styling": {
+    "js": "/nav-admob-liftoff.js"
+  },
   "redirects": [
     {
-      "source": "/mediation-adapter-gma-sdk/android/admob/liftoff",
-      "destination": "/demand/liftoff",
+      "source": "/v4/mediation-adapter-gma-sdk/android/admob/liftoff",
+      "destination": "/v4/demand/liftoff",
       "permanent": false
     },
     {
       "source": "/Liftoff",
-      "destination": "/demand/liftoff",
+      "destination": "/v4/demand/liftoff",
       "permanent": false
     },
     {
       "source": "/liftoff",
-      "destination": "/demand/liftoff",
+      "destination": "/v4/demand/liftoff",
       "permanent": false
     },
     {
       "source": "/mediation-adapter-gma-sdk/android/Liftoff",
-      "destination": "/demand/liftoff",
-      "permanent": false
-    },
-    {
-      "source": "/mediation-adapter-gma-sdk/android/admob-liftoff",
-      "destination": "/demand/liftoff",
+      "destination": "/v4/demand/liftoff",
       "permanent": false
     },
     {
       "source": "/mediation-adapter-gma-sdk/android/admob",
-      "destination": "/mediation-adapter-gma-sdk/android/admob/index",
+      "destination": "/v4/mediation-adapter-gma-sdk/android/admob/index",
+      "permanent": false
+    },
+    {
+      "source": "/mediation-adapter-gma-sdk/android/admob-liftoff",
+      "destination": "/v4/demand/liftoff",
       "permanent": false
     },
     {
       "source": "/mediation-adapter-gma-sdk/android/admob/V4",
-      "destination": "/mediation-adapter-gma-sdk/android/admob/index",
+      "destination": "/v4/mediation-adapter-gma-sdk/android/admob/index",
       "permanent": false
     },
     {
       "source": "/mediation-adapter-gma-sdk/android/admob-v4",
-      "destination": "/mediation-adapter-gma-sdk/android/admob/index",
+      "destination": "/v4/mediation-adapter-gma-sdk/android/admob/index",
       "permanent": false
     },
     {
       "source": "/mediation-adapter-gma-sdk/android/google-ad-manager/V4",
-      "destination": "/mediation-adapter-gma-sdk/android/google-ad-manager",
+      "destination": "/v4/mediation-adapter-gma-sdk/android/google-ad-manager",
       "permanent": false
     },
     {
       "source": "/mediation-adapter-gma-sdk/android/google-ad-manager-v4",
-      "destination": "/mediation-adapter-gma-sdk/android/google-ad-manager",
+      "destination": "/v4/mediation-adapter-gma-sdk/android/google-ad-manager",
       "permanent": false
     },
     {
       "source": "/",
-      "destination": "/guides/introduction",
+      "destination": "/v4/guides/introduction",
       "permanent": false
     },
     {
       "source": "/README",
-      "destination": "/guides/introduction",
+      "destination": "/v4/guides/introduction",
       "permanent": true
     },
     {
       "source": "/overview",
-      "destination": "/guides/introduction",
+      "destination": "/v4/guides/introduction",
       "permanent": false
     },
     {
       "source": "/gradle-setup/for-gradle-version-7+",
-      "destination": "/guides/gradle-setup",
+      "destination": "/v4/guides/gradle-setup",
       "permanent": true
     },
     {
       "source": "/guides/android/orchestration-sdk",
-      "destination": "/orchestration-sdk/android",
+      "destination": "/v4/orchestration-sdk/android",
       "permanent": false
     },
     {
       "source": "/guides/android/orchestration-sdk/requirements-and-setup",
-      "destination": "/orchestration-sdk/android#requirements",
+      "destination": "/v4/orchestration-sdk/android#requirements",
       "permanent": true
     },
     {
       "source": "/guides/android/orchestration-sdk/initialize-the-sdk",
-      "destination": "/orchestration-sdk/android#initialize-the-sdk",
+      "destination": "/v4/orchestration-sdk/android#initialize-the-sdk",
       "permanent": true
     },
     {
       "source": "/guides/android/orchestration-sdk/load-and-show-ads",
-      "destination": "/orchestration-sdk/android#show-an-ad",
+      "destination": "/v4/orchestration-sdk/android#show-an-ad",
       "permanent": true
     },
     {
       "source": "/guides/android/orchestration-sdk/privacy-and-consent",
-      "destination": "/orchestration-sdk/android#consent--privacy",
+      "destination": "/v4/orchestration-sdk/android#consent--privacy",
       "permanent": true
     },
     {
       "source": "/guides/android/orchestration-sdk/error-reference",
-      "destination": "/orchestration-sdk/android#error-reference",
+      "destination": "/v4/orchestration-sdk/android#error-reference",
       "permanent": true
     },
     {
       "source": "/guides/android/orchestration-sdk/support",
-      "destination": "/orchestration-sdk/android#support",
+      "destination": "/v4/orchestration-sdk/android#support",
       "permanent": true
     },
     {
       "source": "/guides/android/custom-adapter",
-      "destination": "/mediation-adapter-gma-sdk/android/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/android/admob",
       "permanent": true
     },
     {
       "source": "/guides/android/custom-adapter-gma-sdk",
-      "destination": "/mediation-adapter-gma-sdk/android/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/android/admob",
       "permanent": false
     },
     {
       "source": "/guides/android/custom-adapter/overview",
-      "destination": "/mediation-adapter-gma-sdk/android/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/android/admob",
       "permanent": true
     },
     {
       "source": "/guides/android/custom-adapter/admob",
-      "destination": "/mediation-adapter-gma-sdk/android/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/android/admob",
       "permanent": true
     },
     {
       "source": "/guides/android/custom-adapter/google-ad-manager",
-      "destination": "/mediation-adapter-gma-sdk/android/google-ad-manager",
+      "destination": "/v4/mediation-adapter-gma-sdk/android/google-ad-manager",
       "permanent": true
     },
     {
       "source": "/guides/android/custom-adapter/applovin",
-      "destination": "/mediation-adapter-gma-sdk/android/applovin-max",
+      "destination": "/v4/mediation-adapter-gma-sdk/android/applovin-max",
       "permanent": true
     },
     {
       "source": "/guides/android/custom-adapter-gma-sdk/applovin",
-      "destination": "/mediation-adapter-gma-sdk/android/applovin-max",
+      "destination": "/v4/mediation-adapter-gma-sdk/android/applovin-max",
       "permanent": true
     },
     {
       "source": "/guides/android/custom-adapter/levelplay",
-      "destination": "/mediation-adapter-gma-sdk/android/levelplay",
+      "destination": "/v4/mediation-adapter-gma-sdk/android/levelplay",
       "permanent": true
     },
     {
       "source": "/guides/android/custom-adapter/ironsource-levelplay",
-      "destination": "/mediation-adapter-gma-sdk/android/levelplay",
+      "destination": "/v4/mediation-adapter-gma-sdk/android/levelplay",
       "permanent": true
     },
     {
       "source": "/guides/ios/custom-adapter",
-      "destination": "/mediation-adapter-gma-sdk/ios/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/ios/admob",
       "permanent": true
     },
     {
       "source": "/guides/ios/custom-adapter-gma-sdk",
-      "destination": "/mediation-adapter-gma-sdk/ios/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/ios/admob",
       "permanent": false
     },
     {
       "source": "/guides/ios/custom-adapter/overview",
-      "destination": "/mediation-adapter-gma-sdk/ios/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/ios/admob",
       "permanent": true
     },
     {
       "source": "/guides/ios/custom-adapter/admob",
-      "destination": "/mediation-adapter-gma-sdk/ios/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/ios/admob",
       "permanent": true
     },
     {
       "source": "/guides/ios/custom-adapter/google-ad-manager",
-      "destination": "/mediation-adapter-gma-sdk/ios/google-ad-manager",
+      "destination": "/v4/mediation-adapter-gma-sdk/ios/google-ad-manager",
       "permanent": true
     },
     {
       "source": "/guides/ios/custom-adapter/applovin",
-      "destination": "/mediation-adapter-gma-sdk/ios/applovin-max",
+      "destination": "/v4/mediation-adapter-gma-sdk/ios/applovin-max",
       "permanent": true
     },
     {
       "source": "/guides/ios/custom-adapter-gma-sdk/applovin",
-      "destination": "/mediation-adapter-gma-sdk/ios/applovin-max",
+      "destination": "/v4/mediation-adapter-gma-sdk/ios/applovin-max",
       "permanent": true
     },
     {
       "source": "/guides/ios/custom-adapter/levelplay",
-      "destination": "/mediation-adapter-gma-sdk/ios/levelplay",
+      "destination": "/v4/mediation-adapter-gma-sdk/ios/levelplay",
       "permanent": true
     },
     {
       "source": "/guides/ios/custom-adapter/ironsource-levelplay",
-      "destination": "/mediation-adapter-gma-sdk/ios/levelplay",
+      "destination": "/v4/mediation-adapter-gma-sdk/ios/levelplay",
       "permanent": true
     },
     {
       "source": "/guides/flutter/custom-adapter",
-      "destination": "/mediation-adapter-gma-sdk/flutter/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/flutter/admob",
       "permanent": true
     },
     {
       "source": "/guides/flutter/custom-adapter-gma-sdk",
-      "destination": "/mediation-adapter-gma-sdk/flutter/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/flutter/admob",
       "permanent": false
     },
     {
       "source": "/guides/flutter/custom-adapter/overview",
-      "destination": "/mediation-adapter-gma-sdk/flutter/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/flutter/admob",
       "permanent": true
     },
     {
       "source": "/guides/flutter/custom-adapter/admob",
-      "destination": "/mediation-adapter-gma-sdk/flutter/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/flutter/admob",
       "permanent": true
     },
     {
       "source": "/guides/flutter/custom-adapter/google-ad-manager",
-      "destination": "/mediation-adapter-gma-sdk/flutter/google-ad-manager",
+      "destination": "/v4/mediation-adapter-gma-sdk/flutter/google-ad-manager",
       "permanent": true
     },
     {
       "source": "/guides/flutter/custom-adapter/applovin",
-      "destination": "/mediation-adapter-gma-sdk/flutter/applovin-max",
+      "destination": "/v4/mediation-adapter-gma-sdk/flutter/applovin-max",
       "permanent": true
     },
     {
       "source": "/guides/flutter/custom-adapter-gma-sdk/applovin",
-      "destination": "/mediation-adapter-gma-sdk/flutter/applovin-max",
+      "destination": "/v4/mediation-adapter-gma-sdk/flutter/applovin-max",
       "permanent": true
     },
     {
       "source": "/guides/flutter/custom-adapter/levelplay",
-      "destination": "/mediation-adapter-gma-sdk/flutter/levelplay",
+      "destination": "/v4/mediation-adapter-gma-sdk/flutter/levelplay",
       "permanent": true
     },
     {
       "source": "/guides/flutter/custom-adapter/ironsource-levelplay",
-      "destination": "/mediation-adapter-gma-sdk/flutter/levelplay",
+      "destination": "/v4/mediation-adapter-gma-sdk/flutter/levelplay",
       "permanent": true
     },
     {
       "source": "/guides/react-native/custom-adapter",
-      "destination": "/mediation-adapter-gma-sdk/react-native/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/react-native/admob",
       "permanent": true
     },
     {
       "source": "/guides/react-native/custom-adapter-gma-sdk",
-      "destination": "/mediation-adapter-gma-sdk/react-native/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/react-native/admob",
       "permanent": false
     },
     {
       "source": "/guides/react-native/custom-adapter/overview",
-      "destination": "/mediation-adapter-gma-sdk/react-native/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/react-native/admob",
       "permanent": true
     },
     {
       "source": "/guides/react-native/custom-adapter/admob",
-      "destination": "/mediation-adapter-gma-sdk/react-native/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/react-native/admob",
       "permanent": true
     },
     {
       "source": "/guides/react-native/custom-adapter/google-ad-manager",
-      "destination": "/mediation-adapter-gma-sdk/react-native/google-ad-manager",
+      "destination": "/v4/mediation-adapter-gma-sdk/react-native/google-ad-manager",
       "permanent": true
     },
     {
       "source": "/guides/react-native/custom-adapter/applovin",
-      "destination": "/mediation-adapter-gma-sdk/react-native/applovin-max",
+      "destination": "/v4/mediation-adapter-gma-sdk/react-native/applovin-max",
       "permanent": true
     },
     {
       "source": "/guides/react-native/custom-adapter-gma-sdk/applovin",
-      "destination": "/mediation-adapter-gma-sdk/react-native/applovin-max",
+      "destination": "/v4/mediation-adapter-gma-sdk/react-native/applovin-max",
       "permanent": true
     },
     {
       "source": "/guides/react-native/custom-adapter/levelplay",
-      "destination": "/mediation-adapter-gma-sdk/react-native/levelplay",
+      "destination": "/v4/mediation-adapter-gma-sdk/react-native/levelplay",
       "permanent": true
     },
     {
       "source": "/guides/react-native/custom-adapter/ironsource-levelplay",
-      "destination": "/mediation-adapter-gma-sdk/react-native/levelplay",
+      "destination": "/v4/mediation-adapter-gma-sdk/react-native/levelplay",
       "permanent": true
     },
     {
       "source": "/guides/unity/custom-adapter",
-      "destination": "/mediation-adapter-gma-sdk/unity/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/unity/admob",
       "permanent": true
     },
     {
       "source": "/guides/unity/custom-adapter-gma-sdk",
-      "destination": "/mediation-adapter-gma-sdk/unity/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/unity/admob",
       "permanent": false
     },
     {
       "source": "/guides/unity/custom-adapter/overview",
-      "destination": "/mediation-adapter-gma-sdk/unity/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/unity/admob",
       "permanent": true
     },
     {
       "source": "/guides/unity/custom-adapter/admob",
-      "destination": "/mediation-adapter-gma-sdk/unity/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/unity/admob",
       "permanent": true
     },
     {
       "source": "/guides/unity/custom-adapter/google-ad-manager",
-      "destination": "/mediation-adapter-gma-sdk/unity/google-ad-manager",
+      "destination": "/v4/mediation-adapter-gma-sdk/unity/google-ad-manager",
       "permanent": true
     },
     {
       "source": "/guides/unity/custom-adapter/applovin",
-      "destination": "/mediation-adapter-gma-sdk/unity/applovin-max",
+      "destination": "/v4/mediation-adapter-gma-sdk/unity/applovin-max",
       "permanent": true
     },
     {
       "source": "/guides/unity/custom-adapter-gma-sdk/applovin",
-      "destination": "/mediation-adapter-gma-sdk/unity/applovin-max",
+      "destination": "/v4/mediation-adapter-gma-sdk/unity/applovin-max",
       "permanent": true
     },
     {
       "source": "/guides/unity/custom-adapter/levelplay",
-      "destination": "/mediation-adapter-gma-sdk/unity/levelplay",
+      "destination": "/v4/mediation-adapter-gma-sdk/unity/levelplay",
       "permanent": true
     },
     {
       "source": "/guides/unity/custom-adapter/ironsource-levelplay",
-      "destination": "/mediation-adapter-gma-sdk/unity/levelplay",
+      "destination": "/v4/mediation-adapter-gma-sdk/unity/levelplay",
       "permanent": true
     },
     {
       "source": "/guides/cocos/custom-adapter",
-      "destination": "/mediation-adapter-gma-sdk/cocos/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/cocos/admob",
       "permanent": true
     },
     {
       "source": "/guides/cocos/custom-adapter-gma-sdk",
-      "destination": "/mediation-adapter-gma-sdk/cocos/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/cocos/admob",
       "permanent": false
     },
     {
       "source": "/guides/cocos/custom-adapter/overview",
-      "destination": "/mediation-adapter-gma-sdk/cocos/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/cocos/admob",
       "permanent": true
     },
     {
       "source": "/guides/cocos/custom-adapter/admob",
-      "destination": "/mediation-adapter-gma-sdk/cocos/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/cocos/admob",
       "permanent": true
     },
     {
       "source": "/guides/cocos/custom-adapter/google-ad-manager",
-      "destination": "/mediation-adapter-gma-sdk/cocos/google-ad-manager",
+      "destination": "/v4/mediation-adapter-gma-sdk/cocos/google-ad-manager",
       "permanent": true
     },
     {
       "source": "/guides/cocos/custom-adapter/ironsource-levelplay",
-      "destination": "/mediation-adapter-gma-sdk/cocos/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/cocos/admob",
       "permanent": true
     },
     {
       "source": "/guides/native/custom-adapter",
-      "destination": "/mediation-adapter-gma-sdk/android/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/android/admob",
       "permanent": true
     },
     {
       "source": "/guides/android/next-gen",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/android/admob",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/android/admob",
       "permanent": true
     },
     {
       "source": "/guides/android/custom-adapter-gma-next-gen-sdk",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/android/admob",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/android/admob",
       "permanent": false
     },
     {
       "source": "/guides/android/next-gen/overview",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/android/admob",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/android/admob",
       "permanent": true
     },
     {
       "source": "/guides/android/next-gen/admob",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/android/admob",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/android/admob",
       "permanent": true
     },
     {
       "source": "/guides/android/next-gen/google-ad-manager",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/android/google-ad-manager",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/android/google-ad-manager",
       "permanent": true
     },
     {
       "source": "/guides/unity/next-gen",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/unity/admob",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/unity/admob",
       "permanent": true
     },
     {
       "source": "/guides/flutter/next-gen",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/flutter/admob",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/flutter/admob",
       "permanent": true
     },
     {
       "source": "/guides/cocos/next-gen",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/android/admob",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/android/admob",
       "permanent": true
     },
     {
       "source": "/guides/react-native/next-gen",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/android/admob",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/android/admob",
       "permanent": true
     },
     {
       "source": "/guides/cocos/custom-adapter/applovin",
-      "destination": "/mediation-adapter-gma-sdk/cocos/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/cocos/admob",
       "permanent": true
     },
     {
       "source": "/guides/react-native/overview",
-      "destination": "/mediation-adapter-gma-sdk/react-native/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/react-native/admob",
       "permanent": true
     },
     {
       "source": "/getting-started/choose-your-sdk",
-      "destination": "/guides/introduction",
+      "destination": "/v4/guides/introduction",
       "permanent": true
     },
     {
       "source": "/guides/android/custom-adapter-next-gen-sdk",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/android/admob",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/android/admob",
       "permanent": true
     },
     {
       "source": "/guides/android/custom-adapter-next-gen-sdk/admob",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/android/admob",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/android/admob",
       "permanent": true
     },
     {
       "source": "/guides/android/custom-adapter-next-gen-sdk/google-ad-manager",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/android/google-ad-manager",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/android/google-ad-manager",
       "permanent": true
     },
     {
       "source": "/getting-started/introduction",
-      "destination": "/guides/introduction",
+      "destination": "/v4/guides/introduction",
       "permanent": true
     },
     {
       "source": "/getting-started/how-custom-adapters-work",
-      "destination": "/guides/how-mediation-adapter-works",
+      "destination": "/v4/guides/how-mediation-adapter-works",
       "permanent": true
     },
     {
       "source": "/guides/how-custom-adapters-work",
-      "destination": "/guides/how-mediation-adapter-works",
+      "destination": "/v4/guides/how-mediation-adapter-works",
       "permanent": true
     },
     {
       "source": "/getting-started/prerequisites",
-      "destination": "/guides/prerequisites",
+      "destination": "/v4/guides/prerequisites",
       "permanent": true
     },
     {
       "source": "/gradle-setup/for-gradle-version-7-plus",
-      "destination": "/guides/gradle-setup",
+      "destination": "/v4/guides/gradle-setup",
       "permanent": true
     },
     {
       "source": "/guides/android/orchestration-sdk/overview",
-      "destination": "/orchestration-sdk/android",
+      "destination": "/v4/orchestration-sdk/android",
       "permanent": true
     },
     {
       "source": "/mediation-adapter-gma-sdk",
-      "destination": "/mediation-adapter-gma-sdk/android/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/android/admob",
       "permanent": true
     },
     {
       "source": "/mediation-adapter-gma-next-gen-sdk",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/android/admob",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/android/admob",
       "permanent": true
     },
     {
       "source": "/orchestration-sdk",
-      "destination": "/orchestration-sdk/android",
+      "destination": "/v4/orchestration-sdk/android",
       "permanent": true
     },
     {
       "source": "/guides",
-      "destination": "/guides/introduction",
+      "destination": "/v4/guides/introduction",
       "permanent": true
     },
     {
       "source": "/guides/android/custom-adapter-gma-sdk/admob",
-      "destination": "/mediation-adapter-gma-sdk/android/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/android/admob",
       "permanent": true
     },
     {
       "source": "/guides/android/custom-adapter-gma-sdk/google-ad-manager",
-      "destination": "/mediation-adapter-gma-sdk/android/google-ad-manager",
+      "destination": "/v4/mediation-adapter-gma-sdk/android/google-ad-manager",
       "permanent": true
     },
     {
       "source": "/guides/android/custom-adapter-gma-sdk/applovin-max",
-      "destination": "/mediation-adapter-gma-sdk/android/applovin-max",
+      "destination": "/v4/mediation-adapter-gma-sdk/android/applovin-max",
       "permanent": true
     },
     {
       "source": "/guides/android/custom-adapter-gma-sdk/levelplay",
-      "destination": "/mediation-adapter-gma-sdk/android/levelplay",
+      "destination": "/v4/mediation-adapter-gma-sdk/android/levelplay",
       "permanent": true
     },
     {
       "source": "/guides/ios/custom-adapter-gma-sdk/admob",
-      "destination": "/mediation-adapter-gma-sdk/ios/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/ios/admob",
       "permanent": true
     },
     {
       "source": "/guides/ios/custom-adapter-gma-sdk/google-ad-manager",
-      "destination": "/mediation-adapter-gma-sdk/ios/google-ad-manager",
+      "destination": "/v4/mediation-adapter-gma-sdk/ios/google-ad-manager",
       "permanent": true
     },
     {
       "source": "/guides/ios/custom-adapter-gma-sdk/applovin-max",
-      "destination": "/mediation-adapter-gma-sdk/ios/applovin-max",
+      "destination": "/v4/mediation-adapter-gma-sdk/ios/applovin-max",
       "permanent": true
     },
     {
       "source": "/guides/ios/custom-adapter-gma-sdk/levelplay",
-      "destination": "/mediation-adapter-gma-sdk/ios/levelplay",
+      "destination": "/v4/mediation-adapter-gma-sdk/ios/levelplay",
       "permanent": true
     },
     {
       "source": "/guides/flutter/custom-adapter-gma-sdk/admob",
-      "destination": "/mediation-adapter-gma-sdk/flutter/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/flutter/admob",
       "permanent": true
     },
     {
       "source": "/guides/flutter/custom-adapter-gma-sdk/google-ad-manager",
-      "destination": "/mediation-adapter-gma-sdk/flutter/google-ad-manager",
+      "destination": "/v4/mediation-adapter-gma-sdk/flutter/google-ad-manager",
       "permanent": true
     },
     {
       "source": "/guides/flutter/custom-adapter-gma-sdk/applovin-max",
-      "destination": "/mediation-adapter-gma-sdk/flutter/applovin-max",
+      "destination": "/v4/mediation-adapter-gma-sdk/flutter/applovin-max",
       "permanent": true
     },
     {
       "source": "/guides/flutter/custom-adapter-gma-sdk/levelplay",
-      "destination": "/mediation-adapter-gma-sdk/flutter/levelplay",
+      "destination": "/v4/mediation-adapter-gma-sdk/flutter/levelplay",
       "permanent": true
     },
     {
       "source": "/guides/react-native/custom-adapter-gma-sdk/admob",
-      "destination": "/mediation-adapter-gma-sdk/react-native/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/react-native/admob",
       "permanent": true
     },
     {
       "source": "/guides/react-native/custom-adapter-gma-sdk/google-ad-manager",
-      "destination": "/mediation-adapter-gma-sdk/react-native/google-ad-manager",
+      "destination": "/v4/mediation-adapter-gma-sdk/react-native/google-ad-manager",
       "permanent": true
     },
     {
       "source": "/guides/react-native/custom-adapter-gma-sdk/applovin-max",
-      "destination": "/mediation-adapter-gma-sdk/react-native/applovin-max",
+      "destination": "/v4/mediation-adapter-gma-sdk/react-native/applovin-max",
       "permanent": true
     },
     {
       "source": "/guides/react-native/custom-adapter-gma-sdk/levelplay",
-      "destination": "/mediation-adapter-gma-sdk/react-native/levelplay",
+      "destination": "/v4/mediation-adapter-gma-sdk/react-native/levelplay",
       "permanent": true
     },
     {
       "source": "/guides/unity/custom-adapter-gma-sdk/admob",
-      "destination": "/mediation-adapter-gma-sdk/unity/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/unity/admob",
       "permanent": true
     },
     {
       "source": "/guides/unity/custom-adapter-gma-sdk/google-ad-manager",
-      "destination": "/mediation-adapter-gma-sdk/unity/google-ad-manager",
+      "destination": "/v4/mediation-adapter-gma-sdk/unity/google-ad-manager",
       "permanent": true
     },
     {
       "source": "/guides/unity/custom-adapter-gma-sdk/applovin-max",
-      "destination": "/mediation-adapter-gma-sdk/unity/applovin-max",
+      "destination": "/v4/mediation-adapter-gma-sdk/unity/applovin-max",
       "permanent": true
     },
     {
       "source": "/guides/unity/custom-adapter-gma-sdk/levelplay",
-      "destination": "/mediation-adapter-gma-sdk/unity/levelplay",
+      "destination": "/v4/mediation-adapter-gma-sdk/unity/levelplay",
       "permanent": true
     },
     {
       "source": "/guides/cocos/custom-adapter-gma-sdk/admob",
-      "destination": "/mediation-adapter-gma-sdk/cocos/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/cocos/admob",
       "permanent": true
     },
     {
       "source": "/guides/cocos/custom-adapter-gma-sdk/google-ad-manager",
-      "destination": "/mediation-adapter-gma-sdk/cocos/google-ad-manager",
+      "destination": "/v4/mediation-adapter-gma-sdk/cocos/google-ad-manager",
       "permanent": true
     },
     {
       "source": "/guides/cocos-2dx/custom-adapter-gma-sdk/admob",
-      "destination": "/mediation-adapter-gma-sdk/cocos2dx/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/cocos2dx/admob",
       "permanent": true
     },
     {
       "source": "/guides/cocos2dx/custom-adapter-gma-sdk/admob",
-      "destination": "/mediation-adapter-gma-sdk/cocos2dx/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/cocos2dx/admob",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/cocos-2dx/admob",
-      "destination": "/mediation-adapter-gma-sdk/cocos2dx/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/cocos2dx/admob",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/cocos-2dx",
-      "destination": "/mediation-adapter-gma-sdk/cocos2dx/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/cocos2dx/admob",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/cocos2dx",
-      "destination": "/mediation-adapter-gma-sdk/cocos2dx/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/cocos2dx/admob",
       "permanent": true
     },
     {
       "source": "/guides/android/custom-adapter-gma-next-gen-sdk/admob",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/android/admob",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/android/admob",
       "permanent": true
     },
     {
       "source": "/guides/android/custom-adapter-gma-next-gen-sdk/google-ad-manager",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/android/google-ad-manager",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/android/google-ad-manager",
       "permanent": true
     },
     {
       "source": "/guides/android/custom-adapter-gma-next-gen-sdk/applovin-max",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/android/applovin-max",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/android/applovin-max",
       "permanent": true
     },
     {
       "source": "/guides/android/custom-adapter-gma-next-gen-sdk/levelplay",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/android/levelplay",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/android/levelplay",
       "permanent": true
     },
     {
       "source": "/guides/unity/custom-adapter-gma-next-gen-sdk",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/unity/admob",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/unity/admob",
       "permanent": true
     },
     {
       "source": "/guides/unity/custom-adapter-gma-next-gen-sdk/admob",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/unity/admob",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/unity/admob",
       "permanent": true
     },
     {
       "source": "/guides/unity/next-gen/admob",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/unity/admob",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/unity/admob",
       "permanent": true
     },
     {
       "source": "/guides/unity/custom-adapter-gma-next-gen-sdk/levelplay",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/unity/levelplay",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/unity/levelplay",
       "permanent": true
     },
     {
       "source": "/guides/flutter/custom-adapter-gma-next-gen-sdk",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/flutter/admob",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/flutter/admob",
       "permanent": true
     },
     {
       "source": "/guides/flutter/custom-adapter-gma-next-gen-sdk/admob",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/flutter/admob",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/flutter/admob",
       "permanent": true
     },
     {
       "source": "/guides/flutter/next-gen/admob",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/flutter/admob",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/flutter/admob",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-next-gen-sdk/android/admob",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/android/admob",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/android/admob",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-next-gen-sdk/android/applovin-max",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/android/applovin-max",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/android/applovin-max",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-next-gen-sdk/android/google-ad-manager",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/android/google-ad-manager",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/android/google-ad-manager",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-next-gen-sdk/android/levelplay",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/android/levelplay",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/android/levelplay",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-next-gen-sdk/flutter/admob",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/flutter/admob",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/flutter/admob",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-next-gen-sdk/unity/admob",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/unity/admob",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/unity/admob",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-next-gen-sdk/unity/levelplay",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/unity/levelplay",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/unity/levelplay",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/android/admob",
-      "destination": "/mediation-adapter-gma-sdk/android/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/android/admob",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/android/applovin-max",
-      "destination": "/mediation-adapter-gma-sdk/android/applovin-max",
+      "destination": "/v4/mediation-adapter-gma-sdk/android/applovin-max",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/android/google-ad-manager",
-      "destination": "/mediation-adapter-gma-sdk/android/google-ad-manager",
+      "destination": "/v4/mediation-adapter-gma-sdk/android/google-ad-manager",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/android/levelplay",
-      "destination": "/mediation-adapter-gma-sdk/android/levelplay",
+      "destination": "/v4/mediation-adapter-gma-sdk/android/levelplay",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/capacitor/admob",
-      "destination": "/mediation-adapter-gma-sdk/capacitor/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/capacitor/admob",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/cocos/admob",
-      "destination": "/mediation-adapter-gma-sdk/cocos/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/cocos/admob",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/cocos/google-ad-manager",
-      "destination": "/mediation-adapter-gma-sdk/cocos/google-ad-manager",
+      "destination": "/v4/mediation-adapter-gma-sdk/cocos/google-ad-manager",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/cocos2dx/admob",
-      "destination": "/mediation-adapter-gma-sdk/cocos2dx/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/cocos2dx/admob",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/flutter/admob",
-      "destination": "/mediation-adapter-gma-sdk/flutter/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/flutter/admob",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/flutter/applovin-max",
-      "destination": "/mediation-adapter-gma-sdk/flutter/applovin-max",
+      "destination": "/v4/mediation-adapter-gma-sdk/flutter/applovin-max",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/flutter/google-ad-manager",
-      "destination": "/mediation-adapter-gma-sdk/flutter/google-ad-manager",
+      "destination": "/v4/mediation-adapter-gma-sdk/flutter/google-ad-manager",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/flutter/levelplay",
-      "destination": "/mediation-adapter-gma-sdk/flutter/levelplay",
+      "destination": "/v4/mediation-adapter-gma-sdk/flutter/levelplay",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/ios/admob",
-      "destination": "/mediation-adapter-gma-sdk/ios/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/ios/admob",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/ios/applovin-max",
-      "destination": "/mediation-adapter-gma-sdk/ios/applovin-max",
+      "destination": "/v4/mediation-adapter-gma-sdk/ios/applovin-max",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/ios/google-ad-manager",
-      "destination": "/mediation-adapter-gma-sdk/ios/google-ad-manager",
+      "destination": "/v4/mediation-adapter-gma-sdk/ios/google-ad-manager",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/ios/levelplay",
-      "destination": "/mediation-adapter-gma-sdk/ios/levelplay",
+      "destination": "/v4/mediation-adapter-gma-sdk/ios/levelplay",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/react-native/admob",
-      "destination": "/mediation-adapter-gma-sdk/react-native/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/react-native/admob",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/react-native/applovin-max",
-      "destination": "/mediation-adapter-gma-sdk/react-native/applovin-max",
+      "destination": "/v4/mediation-adapter-gma-sdk/react-native/applovin-max",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/react-native/google-ad-manager",
-      "destination": "/mediation-adapter-gma-sdk/react-native/google-ad-manager",
+      "destination": "/v4/mediation-adapter-gma-sdk/react-native/google-ad-manager",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/react-native/levelplay",
-      "destination": "/mediation-adapter-gma-sdk/react-native/levelplay",
+      "destination": "/v4/mediation-adapter-gma-sdk/react-native/levelplay",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/unity/admob",
-      "destination": "/mediation-adapter-gma-sdk/unity/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/unity/admob",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/unity/applovin-max",
-      "destination": "/mediation-adapter-gma-sdk/unity/applovin-max",
+      "destination": "/v4/mediation-adapter-gma-sdk/unity/applovin-max",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/unity/google-ad-manager",
-      "destination": "/mediation-adapter-gma-sdk/unity/google-ad-manager",
+      "destination": "/v4/mediation-adapter-gma-sdk/unity/google-ad-manager",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/unity/levelplay",
-      "destination": "/mediation-adapter-gma-sdk/unity/levelplay",
+      "destination": "/v4/mediation-adapter-gma-sdk/unity/levelplay",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk",
-      "destination": "/mediation-adapter-gma-sdk/android/admob",
+      "destination": "/v4/mediation-adapter-gma-sdk/android/admob",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-next-gen-sdk",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/android/admob",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/android/admob",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-sdk/*",
-      "destination": "/mediation-adapter-gma-sdk/*",
+      "destination": "/v4/mediation-adapter-gma-sdk/*",
       "permanent": true
     },
     {
       "source": "/custom-adapter-gma-next-gen-sdk/*",
-      "destination": "/mediation-adapter-gma-next-gen-sdk/*",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/*",
       "permanent": true
+    },
+    {
+      "source": "/v3",
+      "destination": "/v3/guides/introduction",
+      "permanent": false
+    },
+    {
+      "source": "/v4",
+      "destination": "/v4/guides/introduction",
+      "permanent": false
+    },
+    {
+      "source": "/changelog/*",
+      "destination": "/v4/changelog/*",
+      "permanent": false
+    },
+    {
+      "source": "/guides/*",
+      "destination": "/v4/guides/*",
+      "permanent": false
+    },
+    {
+      "source": "/mediation-adapter-gma-next-gen-sdk/*",
+      "destination": "/v4/mediation-adapter-gma-next-gen-sdk/*",
+      "permanent": false
+    },
+    {
+      "source": "/mediation-adapter-gma-sdk/*",
+      "destination": "/v4/mediation-adapter-gma-sdk/*",
+      "permanent": false
+    },
+    {
+      "source": "/orchestration-sdk/*",
+      "destination": "/v4/orchestration-sdk/*",
+      "permanent": false
+    },
+    {
+      "source": "/reference/*",
+      "destination": "/v4/reference/*",
+      "permanent": false
+    },
+    {
+      "source": "/demand/*",
+      "destination": "/v4/demand/*",
+      "permanent": false
     }
   ],
   "navigation": {
@@ -897,19 +945,19 @@
             "group": "Guides",
             "pages": [
               {
-                "page": "guides/introduction",
+                "page": "v4/guides/introduction",
                 "title": "Introduction"
               },
               {
-                "page": "guides/how-mediation-adapter-works",
+                "page": "v4/guides/how-mediation-adapter-works",
                 "title": "How Mediation Adapter Works"
               },
               {
-                "page": "guides/prerequisites",
+                "page": "v4/guides/prerequisites",
                 "title": "Prerequisites"
               },
               {
-                "page": "guides/gradle-setup",
+                "page": "v4/guides/gradle-setup",
                 "title": "Gradle Setup"
               }
             ]
@@ -928,11 +976,11 @@
                 "expanded": false,
                 "pages": [
                   {
-                    "page": "mediation-adapter-gma-sdk/android/admob/index",
+                    "page": "v4/mediation-adapter-gma-sdk/android/admob/index",
                     "title": "AdMob"
                   },
                   {
-                    "page": "changelog/gma-sdk/android/admob",
+                    "page": "v4/changelog/gma-sdk/android/admob",
                     "title": "Changelog"
                   }
                 ]
@@ -942,11 +990,11 @@
                 "expanded": false,
                 "pages": [
                   {
-                    "page": "mediation-adapter-gma-sdk/android/google-ad-manager",
+                    "page": "v4/mediation-adapter-gma-sdk/android/google-ad-manager",
                     "title": "Google Ad Manager"
                   },
                   {
-                    "page": "changelog/gma-sdk/android/google-ad-manager",
+                    "page": "v4/changelog/gma-sdk/android/google-ad-manager",
                     "title": "Changelog"
                   }
                 ]
@@ -956,11 +1004,11 @@
                 "expanded": false,
                 "pages": [
                   {
-                    "page": "mediation-adapter-gma-sdk/android/applovin-max",
+                    "page": "v4/mediation-adapter-gma-sdk/android/applovin-max",
                     "title": "AppLovin MAX"
                   },
                   {
-                    "page": "changelog/gma-sdk/android/applovin-max",
+                    "page": "v4/changelog/gma-sdk/android/applovin-max",
                     "title": "Changelog"
                   }
                 ]
@@ -970,25 +1018,11 @@
                 "expanded": false,
                 "pages": [
                   {
-                    "page": "mediation-adapter-gma-sdk/android/levelplay",
+                    "page": "v4/mediation-adapter-gma-sdk/android/levelplay",
                     "title": "Unity LevelPlay"
                   },
                   {
-                    "page": "changelog/gma-sdk/android/levelplay",
-                    "title": "Changelog"
-                  }
-                ]
-              },
-              {
-                "group": "TopOn",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "mediation-adapter-gma-sdk/android/topon",
-                    "title": "TopOn"
-                  },
-                  {
-                    "page": "changelog/gma-sdk/android/topon",
+                    "page": "v4/changelog/gma-sdk/android/levelplay",
                     "title": "Changelog"
                   }
                 ]
@@ -1003,11 +1037,11 @@
                 "expanded": false,
                 "pages": [
                   {
-                    "page": "mediation-adapter-gma-next-gen-sdk/android/admob",
+                    "page": "v4/mediation-adapter-gma-next-gen-sdk/android/admob",
                     "title": "AdMob"
                   },
                   {
-                    "page": "changelog/gma-next-gen-sdk/android/admob",
+                    "page": "v4/changelog/gma-next-gen-sdk/android/admob",
                     "title": "Changelog"
                   }
                 ]
@@ -1017,11 +1051,11 @@
                 "expanded": false,
                 "pages": [
                   {
-                    "page": "mediation-adapter-gma-next-gen-sdk/android/google-ad-manager",
+                    "page": "v4/mediation-adapter-gma-next-gen-sdk/android/google-ad-manager",
                     "title": "Google Ad Manager"
                   },
                   {
-                    "page": "changelog/gma-next-gen-sdk/android/google-ad-manager",
+                    "page": "v4/changelog/gma-next-gen-sdk/android/google-ad-manager",
                     "title": "Changelog"
                   }
                 ]
@@ -1031,11 +1065,11 @@
                 "expanded": false,
                 "pages": [
                   {
-                    "page": "mediation-adapter-gma-next-gen-sdk/android/applovin-max",
+                    "page": "v4/mediation-adapter-gma-next-gen-sdk/android/applovin-max",
                     "title": "AppLovin MAX"
                   },
                   {
-                    "page": "changelog/gma-next-gen-sdk/android/applovin-max",
+                    "page": "v4/changelog/gma-next-gen-sdk/android/applovin-max",
                     "title": "Changelog"
                   }
                 ]
@@ -1045,11 +1079,11 @@
                 "expanded": false,
                 "pages": [
                   {
-                    "page": "mediation-adapter-gma-next-gen-sdk/android/levelplay",
+                    "page": "v4/mediation-adapter-gma-next-gen-sdk/android/levelplay",
                     "title": "Unity LevelPlay"
                   },
                   {
-                    "page": "changelog/gma-next-gen-sdk/android/levelplay",
+                    "page": "v4/changelog/gma-next-gen-sdk/android/levelplay",
                     "title": "Changelog"
                   }
                 ]
@@ -1061,507 +1095,7 @@
             "hidden": true,
             "pages": [
               {
-                "page": "mediation-adapter-gma-sdk/android/admob/index",
-                "title": "AdMob"
-              }
-            ],
-            "searchable": true
-          }
-        ]
-      },
-      {
-        "tab": "Native iOS",
-        "icon": "mobile-screen",
-        "groups": [
-          {
-            "group": "Mediation Adapters (GMA SDK)",
-            "pages": [
-              {
-                "group": "AdMob",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "mediation-adapter-gma-sdk/ios/admob",
-                    "title": "AdMob"
-                  },
-                  {
-                    "page": "changelog/gma-sdk/ios/admob",
-                    "title": "Changelog"
-                  }
-                ]
-              },
-              {
-                "group": "Google Ad Manager",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "mediation-adapter-gma-sdk/ios/google-ad-manager",
-                    "title": "Google Ad Manager"
-                  },
-                  {
-                    "page": "changelog/gma-sdk/ios/google-ad-manager",
-                    "title": "Changelog"
-                  }
-                ]
-              },
-              {
-                "group": "AppLovin MAX",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "mediation-adapter-gma-sdk/ios/applovin-max",
-                    "title": "AppLovin MAX"
-                  },
-                  {
-                    "page": "changelog/gma-sdk/ios/applovin-max",
-                    "title": "Changelog"
-                  }
-                ]
-              },
-              {
-                "group": "Unity LevelPlay",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "mediation-adapter-gma-sdk/ios/levelplay",
-                    "title": "Unity LevelPlay"
-                  },
-                  {
-                    "page": "changelog/gma-sdk/ios/levelplay",
-                    "title": "Changelog"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "group": "Mobile tab entry",
-            "hidden": true,
-            "pages": [
-              {
-                "page": "mediation-adapter-gma-sdk/ios/admob",
-                "title": "AdMob"
-              }
-            ],
-            "searchable": true
-          }
-        ]
-      },
-      {
-        "tab": "Flutter",
-        "icon": "mobile-screen",
-        "groups": [
-          {
-            "group": "Mediation Adapters (GMA SDK)",
-            "pages": [
-              {
-                "group": "AdMob",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "mediation-adapter-gma-sdk/flutter/admob",
-                    "title": "AdMob"
-                  },
-                  {
-                    "page": "changelog/gma-sdk/flutter/admob",
-                    "title": "Changelog"
-                  }
-                ]
-              },
-              {
-                "group": "Google Ad Manager",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "mediation-adapter-gma-sdk/flutter/google-ad-manager",
-                    "title": "Google Ad Manager"
-                  },
-                  {
-                    "page": "changelog/gma-sdk/flutter/google-ad-manager",
-                    "title": "Changelog"
-                  }
-                ]
-              },
-              {
-                "group": "AppLovin MAX",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "mediation-adapter-gma-sdk/flutter/applovin-max",
-                    "title": "AppLovin MAX"
-                  },
-                  {
-                    "page": "changelog/gma-sdk/flutter/applovin-max",
-                    "title": "Changelog"
-                  }
-                ]
-              },
-              {
-                "group": "Unity LevelPlay",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "mediation-adapter-gma-sdk/flutter/levelplay",
-                    "title": "Unity LevelPlay"
-                  },
-                  {
-                    "page": "changelog/gma-sdk/flutter/levelplay",
-                    "title": "Changelog"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "group": "Mediation Adapters (GMA Next-Gen SDK)",
-            "pages": [
-              {
-                "group": "AdMob",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "mediation-adapter-gma-next-gen-sdk/flutter/admob",
-                    "title": "AdMob"
-                  },
-                  {
-                    "page": "changelog/gma-next-gen-sdk/flutter/admob",
-                    "title": "Changelog"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "group": "Mobile tab entry",
-            "hidden": true,
-            "pages": [
-              {
-                "page": "mediation-adapter-gma-sdk/flutter/admob",
-                "title": "AdMob"
-              }
-            ],
-            "searchable": true
-          }
-        ]
-      },
-      {
-        "tab": "React Native",
-        "icon": "mobile-screen",
-        "groups": [
-          {
-            "group": "Mediation Adapters (GMA SDK)",
-            "pages": [
-              {
-                "group": "AdMob",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "mediation-adapter-gma-sdk/react-native/admob",
-                    "title": "AdMob"
-                  },
-                  {
-                    "page": "changelog/gma-sdk/react-native/admob",
-                    "title": "Changelog"
-                  }
-                ]
-              },
-              {
-                "group": "Google Ad Manager",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "mediation-adapter-gma-sdk/react-native/google-ad-manager",
-                    "title": "Google Ad Manager"
-                  },
-                  {
-                    "page": "changelog/gma-sdk/react-native/google-ad-manager",
-                    "title": "Changelog"
-                  }
-                ]
-              },
-              {
-                "group": "AppLovin MAX",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "mediation-adapter-gma-sdk/react-native/applovin-max",
-                    "title": "AppLovin MAX"
-                  },
-                  {
-                    "page": "changelog/gma-sdk/react-native/applovin-max",
-                    "title": "Changelog"
-                  }
-                ]
-              },
-              {
-                "group": "Unity LevelPlay",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "mediation-adapter-gma-sdk/react-native/levelplay",
-                    "title": "Unity LevelPlay"
-                  },
-                  {
-                    "page": "changelog/gma-sdk/react-native/levelplay",
-                    "title": "Changelog"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "group": "Mobile tab entry",
-            "hidden": true,
-            "pages": [
-              {
-                "page": "mediation-adapter-gma-sdk/react-native/admob",
-                "title": "AdMob"
-              }
-            ],
-            "searchable": true
-          }
-        ]
-      },
-      {
-        "tab": "Unity",
-        "icon": "mobile-screen",
-        "groups": [
-          {
-            "group": "Mediation Adapters (GMA SDK)",
-            "pages": [
-              {
-                "group": "AdMob",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "mediation-adapter-gma-sdk/unity/admob",
-                    "title": "AdMob"
-                  },
-                  {
-                    "page": "changelog/gma-sdk/unity/admob",
-                    "title": "Changelog"
-                  }
-                ]
-              },
-              {
-                "group": "Google Ad Manager",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "mediation-adapter-gma-sdk/unity/google-ad-manager",
-                    "title": "Google Ad Manager"
-                  },
-                  {
-                    "page": "changelog/gma-sdk/unity/google-ad-manager",
-                    "title": "Changelog"
-                  }
-                ]
-              },
-              {
-                "group": "AppLovin MAX",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "mediation-adapter-gma-sdk/unity/applovin-max",
-                    "title": "AppLovin MAX"
-                  },
-                  {
-                    "page": "changelog/gma-sdk/unity/applovin-max",
-                    "title": "Changelog"
-                  }
-                ]
-              },
-              {
-                "group": "Unity LevelPlay",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "mediation-adapter-gma-sdk/unity/levelplay",
-                    "title": "Unity LevelPlay"
-                  },
-                  {
-                    "page": "changelog/gma-sdk/unity/levelplay",
-                    "title": "Changelog"
-                  }
-                ]
-              },
-              {
-                "group": "TopOn",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "mediation-adapter-gma-sdk/unity/topon",
-                    "title": "TopOn"
-                  },
-                  {
-                    "page": "changelog/gma-sdk/unity/topon",
-                    "title": "Changelog"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "group": "Mediation Adapters (GMA Next-Gen SDK)",
-            "pages": [
-              {
-                "group": "AdMob",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "mediation-adapter-gma-next-gen-sdk/unity/admob",
-                    "title": "AdMob"
-                  },
-                  {
-                    "page": "changelog/gma-next-gen-sdk/unity/admob",
-                    "title": "Changelog"
-                  }
-                ]
-              },
-              {
-                "group": "Unity LevelPlay",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "mediation-adapter-gma-next-gen-sdk/unity/levelplay",
-                    "title": "Unity LevelPlay"
-                  },
-                  {
-                    "page": "changelog/gma-next-gen-sdk/unity/levelplay",
-                    "title": "Changelog"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "group": "Mobile tab entry",
-            "hidden": true,
-            "pages": [
-              {
-                "page": "mediation-adapter-gma-sdk/unity/admob",
-                "title": "AdMob"
-              }
-            ],
-            "searchable": true
-          }
-        ]
-      },
-      {
-        "tab": "Cocos",
-        "icon": "mobile-screen",
-        "groups": [
-          {
-            "group": "Mediation Adapters (GMA SDK)",
-            "pages": [
-              {
-                "group": "AdMob",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "mediation-adapter-gma-sdk/cocos/admob",
-                    "title": "AdMob"
-                  },
-                  {
-                    "page": "changelog/gma-sdk/cocos/admob",
-                    "title": "Changelog"
-                  }
-                ]
-              },
-              {
-                "group": "Google Ad Manager",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "mediation-adapter-gma-sdk/cocos/google-ad-manager",
-                    "title": "Google Ad Manager"
-                  },
-                  {
-                    "page": "changelog/gma-sdk/cocos/google-ad-manager",
-                    "title": "Changelog"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "group": "Mobile tab entry",
-            "hidden": true,
-            "pages": [
-              {
-                "page": "mediation-adapter-gma-sdk/cocos/admob",
-                "title": "AdMob"
-              }
-            ],
-            "searchable": true
-          }
-        ]
-      },
-      {
-        "tab": "Cocos2dx",
-        "icon": "mobile-screen",
-        "groups": [
-          {
-            "group": "Mediation Adapters (GMA SDK)",
-            "pages": [
-              {
-                "group": "AdMob",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "mediation-adapter-gma-sdk/cocos2dx/admob",
-                    "title": "AdMob"
-                  },
-                  {
-                    "page": "changelog/gma-sdk/cocos2dx/admob",
-                    "title": "Changelog"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "group": "Mobile tab entry",
-            "hidden": true,
-            "pages": [
-              {
-                "page": "mediation-adapter-gma-sdk/cocos2dx/admob",
-                "title": "AdMob"
-              }
-            ],
-            "searchable": true
-          }
-        ]
-      },
-      {
-        "tab": "Capacitor",
-        "icon": "mobile-screen",
-        "groups": [
-          {
-            "group": "Mediation Adapters (GMA SDK)",
-            "pages": [
-              {
-                "group": "AdMob",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "mediation-adapter-gma-sdk/capacitor/admob",
-                    "title": "AdMob"
-                  },
-                  {
-                    "page": "changelog/gma-sdk/capacitor/admob",
-                    "title": "Changelog"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "group": "Mobile tab entry",
-            "hidden": true,
-            "pages": [
-              {
-                "page": "mediation-adapter-gma-sdk/capacitor/admob",
+                "page": "v4/mediation-adapter-gma-sdk/android/admob/index",
                 "title": "AdMob"
               }
             ],
@@ -1577,11 +1111,11 @@
             "group": "Demand",
             "pages": [
               {
-                "page": "demand/partners",
+                "page": "v4/demand/partners",
                 "title": "Supported Demand Partners"
               },
               {
-                "page": "demand/liftoff-setup",
+                "page": "v4/demand/liftoff-setup",
                 "title": "Liftoff (Vungle)"
               }
             ]
@@ -1594,11 +1128,11 @@
                 "expanded": true,
                 "pages": [
                   {
-                    "page": "demand/liftoff",
+                    "page": "v4/demand/liftoff",
                     "title": "Integration"
                   },
                   {
-                    "page": "demand/liftoff-changelog",
+                    "page": "v4/demand/liftoff-changelog",
                     "title": "Changelog"
                   }
                 ]
@@ -1616,7 +1150,7 @@
             "expanded": false,
             "pages": [
               {
-                "page": "changelog/sdk/gma-mediation-android",
+                "page": "v4/changelog/sdk/gma-mediation-android",
                 "title": "Changelog"
               }
             ]
@@ -1626,7 +1160,7 @@
             "expanded": false,
             "pages": [
               {
-                "page": "changelog/sdk/nextgen-gma-mediation-android",
+                "page": "v4/changelog/sdk/nextgen-gma-mediation-android",
                 "title": "Changelog"
               }
             ]
@@ -1636,17 +1170,18 @@
             "expanded": false,
             "pages": [
               {
-                "page": "changelog/sdk/gma-mediation-ios",
+                "page": "v4/changelog/sdk/gma-mediation-ios",
                 "title": "Changelog"
               }
-            ]
+            ],
+            "hidden": true
           },
           {
             "group": "Mobile tab entry",
             "hidden": true,
             "pages": [
               {
-                "page": "changelog/sdk/gma-mediation-android",
+                "page": "v4/changelog/sdk/gma-mediation-android",
                 "title": "Changelog"
               }
             ],
@@ -1662,27 +1197,27 @@
             "group": "Reference",
             "pages": [
               {
-                "page": "reference/class-network-key-registry",
+                "page": "v4/reference/class-network-key-registry",
                 "title": "Class & Network Key Registry"
               },
               {
-                "page": "reference/package-registry",
+                "page": "v4/reference/package-registry",
                 "title": "Package Registry"
               },
               {
-                "page": "reference/compatibility-matrix",
+                "page": "v4/reference/compatibility-matrix",
                 "title": "Compatibility Matrix"
               },
               {
-                "page": "reference/skadnetwork-ids",
+                "page": "v4/reference/skadnetwork-ids",
                 "title": "SKAdNetwork IDs"
               },
               {
-                "page": "reference/troubleshooting",
+                "page": "v4/reference/troubleshooting",
                 "title": "Troubleshooting"
               },
               {
-                "page": "reference/privacy-consent",
+                "page": "v4/reference/privacy-consent",
                 "title": "Privacy & Consent"
               },
               {
@@ -1690,23 +1225,23 @@
                 "expanded": false,
                 "pages": [
                   {
-                    "page": "reference/mediation-integration-setup/admob",
+                    "page": "v4/reference/mediation-integration-setup/admob",
                     "title": "AdMob"
                   },
                   {
-                    "page": "reference/mediation-integration-setup/google-ad-manager",
+                    "page": "v4/reference/mediation-integration-setup/google-ad-manager",
                     "title": "Google Ad Manager"
                   },
                   {
-                    "page": "reference/mediation-integration-setup/applovin-max",
+                    "page": "v4/reference/mediation-integration-setup/applovin-max",
                     "title": "AppLovin MAX"
                   },
                   {
-                    "page": "reference/mediation-integration-setup/levelplay",
+                    "page": "v4/reference/mediation-integration-setup/levelplay",
                     "title": "Unity LevelPlay"
                   },
                   {
-                    "page": "reference/mediation-integration-setup/topon",
+                    "page": "v4/reference/mediation-integration-setup/topon",
                     "title": "TopOn"
                   }
                 ]
@@ -1716,6 +1251,1305 @@
         ]
       },
       {
+        "tab": "Guides​",
+        "icon": "book-open",
+        "groups": [
+          {
+            "group": "Guides",
+            "pages": [
+              {
+                "page": "v3/guides/introduction",
+                "title": "Introduction"
+              },
+              {
+                "page": "v3/guides/how-mediation-adapter-works",
+                "title": "How Mediation Adapter Works"
+              },
+              {
+                "page": "v3/guides/prerequisites",
+                "title": "Prerequisites"
+              },
+              {
+                "page": "v3/guides/gradle-setup",
+                "title": "Gradle Setup"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Native Android​",
+        "icon": "mobile-screen",
+        "groups": [
+          {
+            "group": "Mediation Adapters (GMA SDK)",
+            "pages": [
+              {
+                "group": "AdMob",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/android/admob/index",
+                    "title": "AdMob"
+                  },
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/android/admob/liftoff",
+                    "title": "LiftOFF"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/android/admob",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "Google Ad Manager",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/android/google-ad-manager",
+                    "title": "Google Ad Manager"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/android/google-ad-manager",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "AppLovin MAX",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/android/applovin-max",
+                    "title": "AppLovin MAX"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/android/applovin-max",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "Unity LevelPlay",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/android/levelplay",
+                    "title": "Unity LevelPlay"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/android/levelplay",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "TopOn",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/android/topon",
+                    "title": "TopOn"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/android/topon",
+                    "title": "Changelog"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Mediation Adapters (GMA Next-Gen SDK)",
+            "pages": [
+              {
+                "group": "AdMob",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-next-gen-sdk/android/admob",
+                    "title": "AdMob"
+                  },
+                  {
+                    "page": "v3/changelog/gma-next-gen-sdk/android/admob",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "Google Ad Manager",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-next-gen-sdk/android/google-ad-manager",
+                    "title": "Google Ad Manager"
+                  },
+                  {
+                    "page": "v3/changelog/gma-next-gen-sdk/android/google-ad-manager",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "AppLovin MAX",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-next-gen-sdk/android/applovin-max",
+                    "title": "AppLovin MAX"
+                  },
+                  {
+                    "page": "v3/changelog/gma-next-gen-sdk/android/applovin-max",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "Unity LevelPlay",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-next-gen-sdk/android/levelplay",
+                    "title": "Unity LevelPlay"
+                  },
+                  {
+                    "page": "v3/changelog/gma-next-gen-sdk/android/levelplay",
+                    "title": "Changelog"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Mobile tab entry",
+            "hidden": true,
+            "pages": [
+              {
+                "page": "v3/mediation-adapter-gma-sdk/android/admob/index",
+                "title": "AdMob"
+              }
+            ],
+            "searchable": true
+          }
+        ]
+      },
+      {
+        "tab": "Native iOS​",
+        "icon": "mobile-screen",
+        "groups": [
+          {
+            "group": "Mediation Adapters (GMA SDK)",
+            "pages": [
+              {
+                "group": "AdMob",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/ios/admob",
+                    "title": "AdMob"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/ios/admob",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "Google Ad Manager",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/ios/google-ad-manager",
+                    "title": "Google Ad Manager"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/ios/google-ad-manager",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "AppLovin MAX",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/ios/applovin-max",
+                    "title": "AppLovin MAX"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/ios/applovin-max",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "Unity LevelPlay",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/ios/levelplay",
+                    "title": "Unity LevelPlay"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/ios/levelplay",
+                    "title": "Changelog"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Mobile tab entry",
+            "hidden": true,
+            "pages": [
+              {
+                "page": "v3/mediation-adapter-gma-sdk/ios/admob",
+                "title": "AdMob"
+              }
+            ],
+            "searchable": true
+          }
+        ]
+      },
+      {
+        "tab": "Flutter​",
+        "icon": "mobile-screen",
+        "groups": [
+          {
+            "group": "Mediation Adapters (GMA SDK)",
+            "pages": [
+              {
+                "group": "AdMob",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/flutter/admob",
+                    "title": "AdMob"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/flutter/admob",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "Google Ad Manager",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/flutter/google-ad-manager",
+                    "title": "Google Ad Manager"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/flutter/google-ad-manager",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "AppLovin MAX",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/flutter/applovin-max",
+                    "title": "AppLovin MAX"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/flutter/applovin-max",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "Unity LevelPlay",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/flutter/levelplay",
+                    "title": "Unity LevelPlay"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/flutter/levelplay",
+                    "title": "Changelog"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Mediation Adapters (GMA Next-Gen SDK)",
+            "pages": [
+              {
+                "group": "AdMob",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-next-gen-sdk/flutter/admob",
+                    "title": "AdMob"
+                  },
+                  {
+                    "page": "v3/changelog/gma-next-gen-sdk/flutter/admob",
+                    "title": "Changelog"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Mobile tab entry",
+            "hidden": true,
+            "pages": [
+              {
+                "page": "v3/mediation-adapter-gma-sdk/flutter/admob",
+                "title": "AdMob"
+              }
+            ],
+            "searchable": true
+          }
+        ]
+      },
+      {
+        "tab": "React Native​",
+        "icon": "mobile-screen",
+        "groups": [
+          {
+            "group": "Mediation Adapters (GMA SDK)",
+            "pages": [
+              {
+                "group": "AdMob",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/react-native/admob",
+                    "title": "AdMob"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/react-native/admob",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "Google Ad Manager",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/react-native/google-ad-manager",
+                    "title": "Google Ad Manager"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/react-native/google-ad-manager",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "AppLovin MAX",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/react-native/applovin-max",
+                    "title": "AppLovin MAX"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/react-native/applovin-max",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "Unity LevelPlay",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/react-native/levelplay",
+                    "title": "Unity LevelPlay"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/react-native/levelplay",
+                    "title": "Changelog"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Mobile tab entry",
+            "hidden": true,
+            "pages": [
+              {
+                "page": "v3/mediation-adapter-gma-sdk/react-native/admob",
+                "title": "AdMob"
+              }
+            ],
+            "searchable": true
+          }
+        ]
+      },
+      {
+        "tab": "Unity​",
+        "icon": "mobile-screen",
+        "groups": [
+          {
+            "group": "Mediation Adapters (GMA SDK)",
+            "pages": [
+              {
+                "group": "AdMob",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/unity/admob",
+                    "title": "AdMob"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/unity/admob",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "Google Ad Manager",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/unity/google-ad-manager",
+                    "title": "Google Ad Manager"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/unity/google-ad-manager",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "AppLovin MAX",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/unity/applovin-max",
+                    "title": "AppLovin MAX"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/unity/applovin-max",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "Unity LevelPlay",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/unity/levelplay",
+                    "title": "Unity LevelPlay"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/unity/levelplay",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "TopOn",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/unity/topon",
+                    "title": "TopOn"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/unity/topon",
+                    "title": "Changelog"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Mediation Adapters (GMA Next-Gen SDK)",
+            "pages": [
+              {
+                "group": "AdMob",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-next-gen-sdk/unity/admob",
+                    "title": "AdMob"
+                  },
+                  {
+                    "page": "v3/changelog/gma-next-gen-sdk/unity/admob",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "Unity LevelPlay",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-next-gen-sdk/unity/levelplay",
+                    "title": "Unity LevelPlay"
+                  },
+                  {
+                    "page": "v3/changelog/gma-next-gen-sdk/unity/levelplay",
+                    "title": "Changelog"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Mobile tab entry",
+            "hidden": true,
+            "pages": [
+              {
+                "page": "v3/mediation-adapter-gma-sdk/unity/admob",
+                "title": "AdMob"
+              }
+            ],
+            "searchable": true
+          }
+        ]
+      },
+      {
+        "tab": "Cocos​",
+        "icon": "mobile-screen",
+        "groups": [
+          {
+            "group": "Mediation Adapters (GMA SDK)",
+            "pages": [
+              {
+                "group": "AdMob",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/cocos/admob",
+                    "title": "AdMob"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/cocos/admob",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "Google Ad Manager",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/cocos/google-ad-manager",
+                    "title": "Google Ad Manager"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/cocos/google-ad-manager",
+                    "title": "Changelog"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Mobile tab entry",
+            "hidden": true,
+            "pages": [
+              {
+                "page": "v3/mediation-adapter-gma-sdk/cocos/admob",
+                "title": "AdMob"
+              }
+            ],
+            "searchable": true
+          }
+        ]
+      },
+      {
+        "tab": "Cocos2dx​",
+        "icon": "mobile-screen",
+        "groups": [
+          {
+            "group": "Mediation Adapters (GMA SDK)",
+            "pages": [
+              {
+                "group": "AdMob",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/cocos2dx/admob",
+                    "title": "AdMob"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/cocos2dx/admob",
+                    "title": "Changelog"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Mobile tab entry",
+            "hidden": true,
+            "pages": [
+              {
+                "page": "v3/mediation-adapter-gma-sdk/cocos2dx/admob",
+                "title": "AdMob"
+              }
+            ],
+            "searchable": true
+          }
+        ]
+      },
+      {
+        "tab": "Capacitor​",
+        "icon": "mobile-screen",
+        "groups": [
+          {
+            "group": "Mediation Adapters (GMA SDK)",
+            "pages": [
+              {
+                "group": "AdMob",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/mediation-adapter-gma-sdk/capacitor/admob",
+                    "title": "AdMob"
+                  },
+                  {
+                    "page": "v3/changelog/gma-sdk/capacitor/admob",
+                    "title": "Changelog"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Mobile tab entry",
+            "hidden": true,
+            "pages": [
+              {
+                "page": "v3/mediation-adapter-gma-sdk/capacitor/admob",
+                "title": "AdMob"
+              }
+            ],
+            "searchable": true
+          }
+        ]
+      },
+      {
+        "tab": "SDK changelog​",
+        "icon": "clock",
+        "groups": [
+          {
+            "group": "Android SDK",
+            "expanded": false,
+            "pages": [
+              {
+                "page": "v3/changelog/sdk/gma-mediation-android",
+                "title": "Changelog"
+              }
+            ]
+          },
+          {
+            "group": "Android SDK (GMA Next-Gen)",
+            "expanded": false,
+            "pages": [
+              {
+                "page": "v3/changelog/sdk/nextgen-gma-mediation-android",
+                "title": "Changelog"
+              }
+            ]
+          },
+          {
+            "group": "iOS SDK",
+            "expanded": false,
+            "pages": [
+              {
+                "page": "v3/changelog/sdk/gma-mediation-ios",
+                "title": "Changelog"
+              }
+            ]
+          },
+          {
+            "group": "Mobile tab entry",
+            "hidden": true,
+            "pages": [
+              {
+                "page": "v3/changelog/sdk/gma-mediation-android",
+                "title": "Changelog"
+              }
+            ],
+            "searchable": true
+          }
+        ]
+      },
+      {
+        "tab": "Reference​",
+        "icon": "book",
+        "groups": [
+          {
+            "group": "Reference",
+            "pages": [
+              {
+                "page": "v3/reference/class-network-key-registry",
+                "title": "Class & Network Key Registry"
+              },
+              {
+                "page": "v3/reference/package-registry",
+                "title": "Package Registry"
+              },
+              {
+                "page": "v3/reference/compatibility-matrix",
+                "title": "Compatibility Matrix"
+              },
+              {
+                "page": "v3/reference/skadnetwork-ids",
+                "title": "SKAdNetwork IDs"
+              },
+              {
+                "page": "v3/reference/troubleshooting",
+                "title": "Troubleshooting"
+              },
+              {
+                "page": "v3/reference/privacy-consent",
+                "title": "Privacy & Consent"
+              },
+              {
+                "group": "Mediation Integration Setup",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v3/reference/mediation-integration-setup/admob",
+                    "title": "AdMob"
+                  },
+                  {
+                    "page": "v3/reference/mediation-integration-setup/google-ad-manager",
+                    "title": "Google Ad Manager"
+                  },
+                  {
+                    "page": "v3/reference/mediation-integration-setup/applovin-max",
+                    "title": "AppLovin MAX"
+                  },
+                  {
+                    "page": "v3/reference/mediation-integration-setup/levelplay",
+                    "title": "Unity LevelPlay"
+                  },
+                  {
+                    "page": "v3/reference/mediation-integration-setup/topon",
+                    "title": "TopOn"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Native iOS",
+        "icon": "mobile-screen",
+        "groups": [
+          {
+            "group": "Mediation Adapters (GMA SDK)",
+            "pages": [
+              {
+                "group": "AdMob",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-sdk/ios/admob",
+                    "title": "AdMob"
+                  },
+                  {
+                    "page": "v4/changelog/gma-sdk/ios/admob",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "Google Ad Manager",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-sdk/ios/google-ad-manager",
+                    "title": "Google Ad Manager"
+                  },
+                  {
+                    "page": "v4/changelog/gma-sdk/ios/google-ad-manager",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "AppLovin MAX",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-sdk/ios/applovin-max",
+                    "title": "AppLovin MAX"
+                  },
+                  {
+                    "page": "v4/changelog/gma-sdk/ios/applovin-max",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "Unity LevelPlay",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-sdk/ios/levelplay",
+                    "title": "Unity LevelPlay"
+                  },
+                  {
+                    "page": "v4/changelog/gma-sdk/ios/levelplay",
+                    "title": "Changelog"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Mobile tab entry",
+            "hidden": true,
+            "pages": [
+              {
+                "page": "v4/mediation-adapter-gma-sdk/ios/admob",
+                "title": "AdMob"
+              }
+            ],
+            "searchable": true
+          }
+        ],
+        "hidden": true
+      },
+      {
+        "tab": "Flutter",
+        "icon": "mobile-screen",
+        "groups": [
+          {
+            "group": "Mediation Adapters (GMA SDK)",
+            "pages": [
+              {
+                "group": "AdMob",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-sdk/flutter/admob",
+                    "title": "AdMob"
+                  },
+                  {
+                    "page": "v4/changelog/gma-sdk/flutter/admob",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "Google Ad Manager",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-sdk/flutter/google-ad-manager",
+                    "title": "Google Ad Manager"
+                  },
+                  {
+                    "page": "v4/changelog/gma-sdk/flutter/google-ad-manager",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "AppLovin MAX",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-sdk/flutter/applovin-max",
+                    "title": "AppLovin MAX"
+                  },
+                  {
+                    "page": "v4/changelog/gma-sdk/flutter/applovin-max",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "Unity LevelPlay",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-sdk/flutter/levelplay",
+                    "title": "Unity LevelPlay"
+                  },
+                  {
+                    "page": "v4/changelog/gma-sdk/flutter/levelplay",
+                    "title": "Changelog"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Mediation Adapters (GMA Next-Gen SDK)",
+            "pages": [
+              {
+                "group": "AdMob",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-next-gen-sdk/flutter/admob",
+                    "title": "AdMob"
+                  },
+                  {
+                    "page": "v4/changelog/gma-next-gen-sdk/flutter/admob",
+                    "title": "Changelog"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Mobile tab entry",
+            "hidden": true,
+            "pages": [
+              {
+                "page": "v4/mediation-adapter-gma-sdk/flutter/admob",
+                "title": "AdMob"
+              }
+            ],
+            "searchable": true
+          }
+        ],
+        "hidden": true
+      },
+      {
+        "tab": "React Native",
+        "icon": "mobile-screen",
+        "groups": [
+          {
+            "group": "Mediation Adapters (GMA SDK)",
+            "pages": [
+              {
+                "group": "AdMob",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-sdk/react-native/admob",
+                    "title": "AdMob"
+                  },
+                  {
+                    "page": "v4/changelog/gma-sdk/react-native/admob",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "Google Ad Manager",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-sdk/react-native/google-ad-manager",
+                    "title": "Google Ad Manager"
+                  },
+                  {
+                    "page": "v4/changelog/gma-sdk/react-native/google-ad-manager",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "AppLovin MAX",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-sdk/react-native/applovin-max",
+                    "title": "AppLovin MAX"
+                  },
+                  {
+                    "page": "v4/changelog/gma-sdk/react-native/applovin-max",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "Unity LevelPlay",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-sdk/react-native/levelplay",
+                    "title": "Unity LevelPlay"
+                  },
+                  {
+                    "page": "v4/changelog/gma-sdk/react-native/levelplay",
+                    "title": "Changelog"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Mobile tab entry",
+            "hidden": true,
+            "pages": [
+              {
+                "page": "v4/mediation-adapter-gma-sdk/react-native/admob",
+                "title": "AdMob"
+              }
+            ],
+            "searchable": true
+          }
+        ],
+        "hidden": true
+      },
+      {
+        "tab": "Unity",
+        "icon": "mobile-screen",
+        "groups": [
+          {
+            "group": "Mediation Adapters (GMA SDK)",
+            "pages": [
+              {
+                "group": "AdMob",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-sdk/unity/admob",
+                    "title": "AdMob"
+                  },
+                  {
+                    "page": "v4/changelog/gma-sdk/unity/admob",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "Google Ad Manager",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-sdk/unity/google-ad-manager",
+                    "title": "Google Ad Manager"
+                  },
+                  {
+                    "page": "v4/changelog/gma-sdk/unity/google-ad-manager",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "AppLovin MAX",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-sdk/unity/applovin-max",
+                    "title": "AppLovin MAX"
+                  },
+                  {
+                    "page": "v4/changelog/gma-sdk/unity/applovin-max",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "Unity LevelPlay",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-sdk/unity/levelplay",
+                    "title": "Unity LevelPlay"
+                  },
+                  {
+                    "page": "v4/changelog/gma-sdk/unity/levelplay",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "TopOn",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-sdk/unity/topon",
+                    "title": "TopOn"
+                  },
+                  {
+                    "page": "v4/changelog/gma-sdk/unity/topon",
+                    "title": "Changelog"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Mediation Adapters (GMA Next-Gen SDK)",
+            "pages": [
+              {
+                "group": "AdMob",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-next-gen-sdk/unity/admob",
+                    "title": "AdMob"
+                  },
+                  {
+                    "page": "v4/changelog/gma-next-gen-sdk/unity/admob",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "Unity LevelPlay",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-next-gen-sdk/unity/levelplay",
+                    "title": "Unity LevelPlay"
+                  },
+                  {
+                    "page": "v4/changelog/gma-next-gen-sdk/unity/levelplay",
+                    "title": "Changelog"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Mobile tab entry",
+            "hidden": true,
+            "pages": [
+              {
+                "page": "v4/mediation-adapter-gma-sdk/unity/admob",
+                "title": "AdMob"
+              }
+            ],
+            "searchable": true
+          }
+        ],
+        "hidden": true
+      },
+      {
+        "tab": "Cocos",
+        "icon": "mobile-screen",
+        "groups": [
+          {
+            "group": "Mediation Adapters (GMA SDK)",
+            "pages": [
+              {
+                "group": "AdMob",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-sdk/cocos/admob",
+                    "title": "AdMob"
+                  },
+                  {
+                    "page": "v4/changelog/gma-sdk/cocos/admob",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "Google Ad Manager",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-sdk/cocos/google-ad-manager",
+                    "title": "Google Ad Manager"
+                  },
+                  {
+                    "page": "v4/changelog/gma-sdk/cocos/google-ad-manager",
+                    "title": "Changelog"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Mobile tab entry",
+            "hidden": true,
+            "pages": [
+              {
+                "page": "v4/mediation-adapter-gma-sdk/cocos/admob",
+                "title": "AdMob"
+              }
+            ],
+            "searchable": true
+          }
+        ],
+        "hidden": true
+      },
+      {
+        "tab": "Cocos2dx",
+        "icon": "mobile-screen",
+        "groups": [
+          {
+            "group": "Mediation Adapters (GMA SDK)",
+            "pages": [
+              {
+                "group": "AdMob",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-sdk/cocos2dx/admob",
+                    "title": "AdMob"
+                  },
+                  {
+                    "page": "v4/changelog/gma-sdk/cocos2dx/admob",
+                    "title": "Changelog"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Mobile tab entry",
+            "hidden": true,
+            "pages": [
+              {
+                "page": "v4/mediation-adapter-gma-sdk/cocos2dx/admob",
+                "title": "AdMob"
+              }
+            ],
+            "searchable": true
+          }
+        ],
+        "hidden": true
+      },
+      {
+        "tab": "Capacitor",
+        "icon": "mobile-screen",
+        "groups": [
+          {
+            "group": "Mediation Adapters (GMA SDK)",
+            "pages": [
+              {
+                "group": "AdMob",
+                "expanded": false,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-sdk/capacitor/admob",
+                    "title": "AdMob"
+                  },
+                  {
+                    "page": "v4/changelog/gma-sdk/capacitor/admob",
+                    "title": "Changelog"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Mobile tab entry",
+            "hidden": true,
+            "pages": [
+              {
+                "page": "v4/mediation-adapter-gma-sdk/capacitor/admob",
+                "title": "AdMob"
+              }
+            ],
+            "searchable": true
+          }
+        ],
+        "hidden": true
+      },
+      {
         "tab": "Orchestration SDK",
         "icon": "code",
         "groups": [
@@ -1723,7 +2557,23 @@
             "group": "Orchestration SDK",
             "pages": [
               {
-                "page": "orchestration-sdk/android",
+                "page": "v4/orchestration-sdk/android",
+                "title": "Native Android"
+              }
+            ]
+          }
+        ],
+        "hidden": true
+      },
+      {
+        "tab": "Orchestration SDK​",
+        "icon": "code",
+        "groups": [
+          {
+            "group": "Orchestration SDK",
+            "pages": [
+              {
+                "page": "v3/orchestration-sdk/android",
                 "title": "Native Android"
               }
             ]

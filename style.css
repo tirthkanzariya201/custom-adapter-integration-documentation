@@ -743,3 +743,17 @@ article table:not(.package-registry-table) td code,
   margin-bottom: 0.55rem !important;
 }
 
+/* URL-only LiftOFF guide: keep it out of the sidebar UI (nav entry still
+   exists so Jamdesk expands AdMob and activates Native Android). */
+.sidebar-nav-groups a[href$="/admob/liftoff"] {
+  display: none !important;
+}
+
+
+/* v3 / v4 docs: Jamdesk has no versioned navigation, so docs.json lists both
+   sets of tabs. Show only the menu links for the version of the current page
+   (v4 unless the sidebar is a v3 one). Page content and footer are untouched. */
+body:has(.sidebar-nav-groups a[href^="/v3/"]) a[href^="/v4/"]:not(article a):not(footer a),
+body:not(:has(.sidebar-nav-groups a[href^="/v3/"])) a[href^="/v3/"]:not(article a):not(footer a) {
+  display: none !important;
+}

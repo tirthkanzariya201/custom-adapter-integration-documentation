@@ -1,0 +1,215 @@
+---
+title: Changelog - Android SDK
+description: >-
+  Track every Android SDK release from 2.0.14 to 4.2.0, with dated entries for
+  added features, changes, and fixes across ad types and mediation.
+---
+
+<Update label="December 10, 2026">
+
+<p className="cl-version" id="version-420">4.2.0</p>
+
+<p className="cl-kind cl-added">Added</p>
+
+- Adds LiftOFF as a demand partner, with streaming ad requests and partner selection based on CPM.
+
+</Update>
+
+<Update label="December 1, 2026">
+
+<p className="cl-version" id="version-410">4.1.0</p>
+
+<p className="cl-kind cl-changed">Action required</p>
+
+- Replace the dependency. Remove this line:
+
+```
+io.github.tapmind-tech:tapmindsdk
+```
+
+- Add:
+
+```
+implementation("com.tapmind:tapmindsdk:4.1.0")
+```
+
+- If your code reads TapMind's `BuildConfig`, import `com.tapmind.sdk.BuildConfig` instead of `com.tapminds.BuildConfig`.
+
+<p className="cl-kind cl-added">Added</p>
+
+- Consent: TapMind reads and honors the TCF, GPP and US Privacy signals saved by your consent tool (CMP), and your Google Mobile Ads privacy settings.
+- Remote pause: TapMind can pause its own ads for your whole app, or for one placement, without an app update. While paused, TapMind ads are not served and mediation moves on to your next ad source.
+- Ads that are loaded but never shown are released automatically, which reduces memory use.
+
+<p className="cl-kind cl-changed">Changed</p>
+
+- TapMind now serves ads on Android 7.0 (API 24) and higher. You do not need to change your app's minSdk. On phones below Android 7.0, mediation fills from your other ad sources.
+- Updated libraries that come with the SDK: Retrofit 2.11.0 to 3.0.0, and Gson 2.13.1 to 2.14.0. If your app also uses either library, check that it works with the new version.
+
+<p className="cl-kind cl-fixed">Fixed</p>
+
+- TapMind no longer overwrites the ad request settings your app gives Google, such as child-directed and under-age-of-consent tags, the ad content rating limit and test devices.
+- When several ads were requested at the same time, an ad loaded for one ad format could be served to a request for another format. Each request now gets the ad that matches it.
+- Ad callbacks that were missing are now delivered.
+- Rewarded ads: the reward was granted as soon as the ad was shown, even if the user closed it early. It is now granted only after the video is completed. The impression is still reported when the ad is shown.
+- Native ads: clicks and audio mute/unmute did not work. Both now work. The AdChoices icon is also fixed.
+- Banner and native ads no longer load for screens that are already closed.
+
+</Update>
+
+<Update label="November 5, 2026">
+
+<p className="cl-version" id="version-401">4.0.1</p>
+
+Requires Google Mobile Ads SDK 25.0.0 or higher.
+
+<p className="cl-kind cl-changed">Action required</p>
+
+- Replace the dependency. Remove this line:
+
+```
+io.github.tapmind-tech:tapmindsdk
+```
+
+- Add:
+
+```
+implementation("com.tapmind:tapmindsdk:4.0.1")
+```
+
+- If your code reads TapMind's `BuildConfig`, import `com.tapmind.sdk.BuildConfig` instead of `com.tapminds.BuildConfig`.
+
+<p className="cl-kind cl-added">Added</p>
+
+- Consent: TapMind reads and honors the TCF, GPP and US Privacy signals saved by your consent tool (CMP), and your Google Mobile Ads privacy settings.
+- Remote pause: TapMind can pause its own ads for your whole app, or for one placement, without an app update. While paused, TapMind ads are not served and mediation moves on to your next ad source.
+- Ads that are loaded but never shown are released automatically, which reduces memory use.
+
+<p className="cl-kind cl-changed">Changed</p>
+
+- TapMind now serves ads on Android 7.0 (API 24) and higher. You do not need to change your app's minSdk. On phones below Android 7.0, mediation fills from your other ad sources.
+- Updated libraries that come with the SDK: Retrofit 2.11.0 to 3.0.0, and Gson 2.13.1 to 2.14.0. If your app also uses either library, check that it works with the new version.
+
+<p className="cl-kind cl-fixed">Fixed</p>
+
+- TapMind no longer overwrites the ad request settings your app gives Google, such as child-directed and under-age-of-consent tags, the ad content rating limit and test devices.
+- When several ads were requested at the same time, an ad loaded for one ad format could be served to a request for another format. Each request now gets the ad that matches it.
+- Ad callbacks that were missing are now delivered.
+- Rewarded ads: the reward was granted as soon as the ad was shown, even if the user closed it early. It is now granted only after the video is completed. The impression is still reported when the ad is shown.
+- Native ads: clicks and audio mute/unmute did not work. Both now work. The AdChoices icon is also fixed.
+- Banner and native ads no longer load for screens that are already closed.
+
+</Update>
+
+<Update label="October 31, 2026">
+
+<p className="cl-version" id="version-307">3.0.7</p>
+
+<p className="cl-kind cl-fixed">Fixed</p>
+
+- Fixed a race condition from concurrent operations.
+- Updated payload handling to use local, ad-instance storage.
+
+<p className="cl-kind cl-added">Added</p>
+
+- Added validation for ad format mismatches.
+
+</Update>
+
+<Update label="August 26, 2026">
+
+<p className="cl-version" id="version-305">3.0.5</p>
+
+<p className="cl-kind cl-added">Added</p>
+
+- Added Tapmind SDK logs.
+
+</Update>
+
+<Update label="August 6, 2026">
+
+<p className="cl-version" id="version-304">3.0.4</p>
+
+<p className="cl-kind cl-changed">Changed</p>
+
+- Added AppLovin mediation tracking.
+
+</Update>
+
+<Update label="July 29, 2026">
+
+<p className="cl-version" id="version-303">3.0.3</p>
+
+<p className="cl-kind cl-added">Added</p>
+
+- Added banner ad refresh.
+
+</Update>
+
+<Update label="July 27, 2026">
+
+<p className="cl-version" id="version-302">3.0.2</p>
+
+<p className="cl-kind cl-added">Added</p>
+
+- Added App Open ad type support.
+
+</Update>
+
+<Update label="July 23, 2026">
+
+<p className="cl-version" id="version-301">3.0.1</p>
+
+<p className="cl-kind cl-changed">Changed</p>
+
+- Updated ad responses for the full ad cycle.
+
+</Update>
+
+<Update label="July 21, 2026">
+
+<p className="cl-version" id="version-300">3.0.0</p>
+
+<p className="cl-kind cl-changed">Changed</p>
+
+- Updated Adapter class names for version 3. See the [Class & Network Key Registry](/v4/reference/class-network-key-registry).
+
+</Update>
+
+<Update label="June 29, 2026">
+
+<p className="cl-version" id="version-2023">2.0.23</p>
+
+<p className="cl-kind cl-fixed">Fixed</p>
+
+- Fixed multiple ads showing at the same time.
+
+</Update>
+
+<Update label="June 19, 2026 - 2.0.22">
+
+<p className="cl-version" id="version-2022">2.0.22</p>
+
+<p className="cl-kind cl-changed">Changed</p>
+
+- Removed Tapmind SDK logs.
+
+</Update>
+
+<Update label="June 19, 2026 - 2.0.16">
+
+<p className="cl-version" id="version-2016">2.0.16</p>
+
+</Update>
+
+<Update label="June 11, 2026">
+
+<p className="cl-version" id="version-2015">2.0.15</p>
+
+</Update>
+
+<Update label="June 10, 2026">
+
+<p className="cl-version" id="version-2014">2.0.14</p>
+
+</Update>
