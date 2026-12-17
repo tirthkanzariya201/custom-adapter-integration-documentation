@@ -1104,6 +1104,56 @@
         ]
       },
       {
+        "tab": "Unity",
+        "icon": "mobile-screen",
+        "groups": [
+          {
+            "group": "Mediation Adapters (GMA SDK)",
+            "pages": [
+              {
+                "group": "AdMob",
+                "expanded": true,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-sdk/unity/admob",
+                    "title": "AdMob"
+                  },
+                  {
+                    "page": "v4/changelog/gma-sdk/unity/admob",
+                    "title": "Changelog"
+                  }
+                ]
+              },
+              {
+                "group": "AppLovin MAX",
+                "expanded": true,
+                "pages": [
+                  {
+                    "page": "v4/mediation-adapter-gma-sdk/unity/applovin-max",
+                    "title": "AppLovin MAX"
+                  },
+                  {
+                    "page": "v4/changelog/gma-sdk/unity/applovin-max",
+                    "title": "Changelog"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Mobile tab entry",
+            "hidden": true,
+            "pages": [
+              {
+                "page": "v4/mediation-adapter-gma-sdk/unity/admob",
+                "title": "AdMob"
+              }
+            ],
+            "searchable": true
+          }
+        ]
+      },
+      {
         "tab": "Demand",
         "icon": "bullseye",
         "groups": [
@@ -1151,16 +1201,6 @@
             "pages": [
               {
                 "page": "v4/changelog/sdk/gma-mediation-android",
-                "title": "Changelog"
-              }
-            ]
-          },
-          {
-            "group": "Android SDK (GMA Next-Gen)",
-            "expanded": false,
-            "pages": [
-              {
-                "page": "v4/changelog/sdk/nextgen-gma-mediation-android",
                 "title": "Changelog"
               }
             ]
@@ -1291,10 +1331,6 @@
                   {
                     "page": "v3/mediation-adapter-gma-sdk/android/admob/index",
                     "title": "AdMob"
-                  },
-                  {
-                    "page": "v3/mediation-adapter-gma-sdk/android/admob/liftoff",
-                    "title": "LiftOFF"
                   },
                   {
                     "page": "v3/changelog/gma-sdk/android/admob",
@@ -2290,132 +2326,6 @@
             "pages": [
               {
                 "page": "v4/mediation-adapter-gma-sdk/react-native/admob",
-                "title": "AdMob"
-              }
-            ],
-            "searchable": true
-          }
-        ],
-        "hidden": true
-      },
-      {
-        "tab": "Unity",
-        "icon": "mobile-screen",
-        "groups": [
-          {
-            "group": "Mediation Adapters (GMA SDK)",
-            "pages": [
-              {
-                "group": "AdMob",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "v4/mediation-adapter-gma-sdk/unity/admob",
-                    "title": "AdMob"
-                  },
-                  {
-                    "page": "v4/changelog/gma-sdk/unity/admob",
-                    "title": "Changelog"
-                  }
-                ]
-              },
-              {
-                "group": "Google Ad Manager",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "v4/mediation-adapter-gma-sdk/unity/google-ad-manager",
-                    "title": "Google Ad Manager"
-                  },
-                  {
-                    "page": "v4/changelog/gma-sdk/unity/google-ad-manager",
-                    "title": "Changelog"
-                  }
-                ]
-              },
-              {
-                "group": "AppLovin MAX",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "v4/mediation-adapter-gma-sdk/unity/applovin-max",
-                    "title": "AppLovin MAX"
-                  },
-                  {
-                    "page": "v4/changelog/gma-sdk/unity/applovin-max",
-                    "title": "Changelog"
-                  }
-                ]
-              },
-              {
-                "group": "Unity LevelPlay",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "v4/mediation-adapter-gma-sdk/unity/levelplay",
-                    "title": "Unity LevelPlay"
-                  },
-                  {
-                    "page": "v4/changelog/gma-sdk/unity/levelplay",
-                    "title": "Changelog"
-                  }
-                ]
-              },
-              {
-                "group": "TopOn",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "v4/mediation-adapter-gma-sdk/unity/topon",
-                    "title": "TopOn"
-                  },
-                  {
-                    "page": "v4/changelog/gma-sdk/unity/topon",
-                    "title": "Changelog"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "group": "Mediation Adapters (GMA Next-Gen SDK)",
-            "pages": [
-              {
-                "group": "AdMob",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "v4/mediation-adapter-gma-next-gen-sdk/unity/admob",
-                    "title": "AdMob"
-                  },
-                  {
-                    "page": "v4/changelog/gma-next-gen-sdk/unity/admob",
-                    "title": "Changelog"
-                  }
-                ]
-              },
-              {
-                "group": "Unity LevelPlay",
-                "expanded": false,
-                "pages": [
-                  {
-                    "page": "v4/mediation-adapter-gma-next-gen-sdk/unity/levelplay",
-                    "title": "Unity LevelPlay"
-                  },
-                  {
-                    "page": "v4/changelog/gma-next-gen-sdk/unity/levelplay",
-                    "title": "Changelog"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "group": "Mobile tab entry",
-            "hidden": true,
-            "pages": [
-              {
-                "page": "v4/mediation-adapter-gma-sdk/unity/admob",
                 "title": "AdMob"
               }
             ],

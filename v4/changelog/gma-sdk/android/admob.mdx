@@ -1,9 +1,32 @@
 ---
 title: Changelog - AdMob - Native Android
 description: >-
-  Track every release of the TapMind AdMob native Android mediation adapter,
-  from version 2.1.11 through 1.4.2.0.0, with added, changed, and fixed notes.
+  Track every release of the TapMind AdMob native Android mediation adapter from version 1.4.0.1.0 through 1.4.2.1.0, with added, changed, and fixed notes.
 ---
+
+
+<Update label="December 17, 2026">
+
+<p className="cl-version" id="version-14210">1.4.2.1.0</p>
+
+Includes TapMind SDK [4.2.1](/v4/changelog/sdk/gma-mediation-android#version-421).
+
+<p className="cl-kind cl-changed">Action required</p>
+
+- Update the dependency:
+
+```
+implementation("com.tapmind:tapmindsdk-adapter-admob:1.4.2.1.0")
+```
+
+- If you use Liftoff demand, update the manifest key to `tapmind.sdk.liftoff.key`. The previous misspelled key `tampmind.sdk.liftoff.key` is no longer read.
+
+<p className="cl-kind cl-fixed">Fixed</p>
+
+- Fixes the Liftoff manifest key. The key is now `tapmind.sdk.liftoff.key`.
+- Supports Liftoff SDK 7.7.9.
+
+</Update>
 
 <Update label="December 10, 2026">
 
@@ -65,114 +88,5 @@ implementation("com.tapmind:tapmindsdk-adapter-admob:1.4.0.1.0")
 - Rewarded ads: the reward was granted as soon as the ad was shown, even if the user closed it early. It is now granted only after the video is completed. The impression is still reported when the ad is shown.
 - Native ads: clicks and audio mute/unmute did not work. Both now work. The AdChoices icon is also fixed.
 - Banner and native ads no longer load for screens that are already closed.
-
-</Update>
-
-<Update label="October 31, 2026">
-
-<p className="cl-version" id="version-306">3.0.6</p>
-
-Linked to core SDK version: [v3.0.7](/v4/changelog/sdk/gma-mediation-android#version-307)
-
-<p className="cl-kind cl-fixed">Fixed</p>
-
-- Fixed a race condition from concurrent operations.
-- Updated payload handling to use local, ad-instance storage.
-
-<p className="cl-kind cl-added">Added</p>
-
-- Added validation for ad format mismatches.
-
-</Update>
-
-<Update label="August 28, 2026">
-
-<p className="cl-version" id="version-304">3.0.4</p>
-
-Linked to core SDK version: [v3.0.5](/v4/changelog/sdk/gma-mediation-android#version-305)
-
-<p className="cl-kind cl-fixed">Fixed</p>
-
-- Fixed late rewarded-ad callbacks.
-
-</Update>
-
-<Update label="July 30, 2026">
-
-<p className="cl-version" id="version-302">3.0.2</p>
-
-Linked to core SDK version: [v3.0.3](/v4/changelog/sdk/gma-mediation-android#version-303)
-
-<p className="cl-kind cl-added">Added</p>
-
-- Added banner ad refresh.
-
-</Update>
-
-<Update label="July 28, 2026">
-
-<p className="cl-version" id="version-301">3.0.1</p>
-
-Linked to core SDK version: [v3.0.2](/v4/changelog/sdk/gma-mediation-android#version-302)
-
-<p className="cl-kind cl-added">Added</p>
-
-- Added App Open ad type support.
-
-</Update>
-
-<Update label="July 23, 2026">
-
-<p className="cl-version" id="version-300">3.0.0</p>
-
-Linked to core SDK version: [v3.0.0](/v4/changelog/sdk/gma-mediation-android#version-300)
-
-<p className="cl-kind cl-changed">Changed</p>
-
-- Updated Adapter classname to `com.tapmind.mediation.TapMindAdmobAdapter`.
-
-</Update>
-
-<Update label="June 30, 2026">
-
-<p className="cl-version" id="version-2114">2.1.14</p>
-
-Linked to core SDK version: [v2.0.23](/v4/changelog/sdk/gma-mediation-android#version-2023)
-
-<p className="cl-kind cl-fixed">Fixed</p>
-
-- Fixed multiple ads showing at the same time.
-
-</Update>
-
-<Update label="June 21, 2026">
-
-<p className="cl-version" id="version-2113">2.1.13</p>
-
-Linked to core SDK version: [v2.0.22](/v4/changelog/sdk/gma-mediation-android#version-2022)
-
-<p className="cl-kind cl-changed">Changed</p>
-
-- Removed Tapmind SDK logs.
-
-</Update>
-
-<Update label="June 12, 2026">
-
-<p className="cl-version" id="version-2112">2.1.12</p>
-
-Linked to core SDK version: [v2.0.15](/v4/changelog/sdk/gma-mediation-android#version-2015)
-
-<p className="cl-kind cl-added">Added</p>
-
-- Added an ad timeout that returns no-fill.
-
-</Update>
-
-<Update label="June 11, 2026">
-
-<p className="cl-version" id="version-2111">2.1.11</p>
-
-Linked to core SDK version: [v2.0.14](/v4/changelog/sdk/gma-mediation-android#version-2014)
 
 </Update>

@@ -2,7 +2,7 @@
   "$comment": "Edit a version here, then run: npm run sync-versions. That updates every guide that shows the number. Unity and Cocos have no version in docs (git/zip links). For native iOS, null means unpinned (pod name only, latest). Set a string only when the release note says to pin that version.",
   "mediation-adapter-gma-sdk": {
     "native-android": {
-      "admob": "1.4.0.1.0",
+      "admob": "1.4.2.1.0",
       "google-ad-manager": "3.4.0.1.0",
       "applovin-max": "5.4.1.0.1",
       "levelplay": "7.4.1.0.0"
@@ -30,8 +30,8 @@
     "native-android": {
       "admob": "41.4.1.0.0",
       "google-ad-manager": "42.4.1.0.0",
-      "applovin-max": "2.0.0",
-      "levelplay": "2.0.0"
+      "applovin-max": "43.4.1.0.0",
+      "levelplay": "44.4.1.0.0"
     },
     "flutter": {
       "admob": "1.0.1"

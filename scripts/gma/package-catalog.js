@@ -12,8 +12,8 @@ const ANDROID_ARTIFACT = {
   'mediation-adapter-gma-next-gen-sdk': {
     admob: 'tapmindsdk-adapter-admob-ng',
     'google-ad-manager': 'tapmindsdk-adapter-gam-ng',
-    'applovin-max': 'customadapter-applovin-nextgen',
-    levelplay: 'customadapter-ironsource-nextgen',
+    'applovin-max': 'tapmindsdk-adapter-applovin-ng',
+    levelplay: 'tapmindsdk-adapter-levelplay-ng',
   },
 };
 
@@ -27,6 +27,8 @@ const ANDROID_GROUP = {
   'mediation-adapter-gma-next-gen-sdk': {
     admob: 'com.tapmind',
     'google-ad-manager': 'com.tapmind',
+    'applovin-max': 'com.tapmind',
+    levelplay: 'com.tapmind',
   },
 };
 

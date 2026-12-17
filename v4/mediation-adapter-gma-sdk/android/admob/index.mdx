@@ -34,7 +34,7 @@ Open the `build.gradle` (Module: app) file and add:
 
 ```
 dependencies {
-    implementation("com.tapmind:tapmindsdk-adapter-admob:1.4.0.1.0")
+    implementation("com.tapmind:tapmindsdk-adapter-admob:1.4.2.1.0")
     implementation("com.google.android.gms:play-services-ads:25.0.0")
 }
 ```
@@ -58,7 +58,7 @@ After install and dashboard configuration:
 
 1. Run your app in a debug build. TapMind's test mode is enabled automatically in debug builds and serves test ads at a high fill rate.
 2. Request an ad through your mediation SDK as you normally would.
-3. Confirm a TapMind ad fills. Check logs for the tag `TapMindAdapter`.
+3. Confirm a TapMind ad fills. Check logs for the tag `TapMindSDK`.
 4. When verified, build in release mode for production - test mode is disabled automatically in release builds, and live ads serve.
 
 Note: Test mode is automatic. It follows your build type: debug = test ads, release = live ads. There is no flag to enable or disable, and nothing to turn off before going live.
