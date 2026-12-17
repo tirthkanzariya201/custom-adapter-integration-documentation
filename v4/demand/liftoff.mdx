@@ -1,0 +1,139 @@
+---
+title: Integrate Liftoff with TapMind on Android
+description: >-
+  Liftoff demand through the TapMind AdMob adapter supports Banner, Interstitial, Rewarded, Native, and App Open.
+---
+
+<Note>
+Liftoff currently works with **AdMob mediation only**.
+</Note>
+
+## Prerequisites
+
+### Compatibility matrix
+
+| Mediation platform | Adapter version | TapMind SDK | Liftoff SDK | Mediation SDK |
+| --- | --- | --- | --- | --- |
+| AdMob | 1.4.2.1.0 | 4.2.1 | 7.7.9 | 25.5.0 |
+
+Your app also needs `minSdkVersion` 24 or higher, `compileSdkVersion` 35 or higher, Gradle 8.7 or higher, and Android Gradle Plugin 8.6 or higher. See the [Compatibility Matrix](/v4/reference/compatibility-matrix).
+
+### Before you begin
+
+<Warning>
+If your app already uses Liftoff as an ad source anywhere else, you can't use it through TapMind until you remove it.
+</Warning>
+
+TapMind must be the only way your app uses Liftoff (formerly Vungle):
+
+1. **Do not initialize the Liftoff SDK.** Remove any `VungleAds.init(...)` call. TapMind initializes the SDK for you.
+2. **Do not load or show Liftoff ads yourself.** Remove your Liftoff ad code and placements, for all ad formats.
+3. **Do not use Liftoff in a mediation platform.** Turn it off as an ad source in every platform, for both bidding and waterfall. Remove the Liftoff (Vungle) mediation adapter from your app.
+
+The Liftoff SDK works with one Liftoff app ID at a time. A second integration conflicts with TapMind: ads may not fill, may stop working, or may be counted under the wrong account.
+
+Ask your account manager to turn on Liftoff and to provide the Liftoff App ID. See the [Liftoff publisher guide](/v4/demand/liftoff-setup).
+
+## Install the SDK
+
+Make sure your project includes these repositories, in `settings.gradle` under `dependencyResolutionManagement` on [Gradle 7+](/v4/guides/gradle-setup):
+
+```
+repositories {
+    google()
+    mavenCentral()
+    maven { url 'https://jitpack.io' }
+}
+```
+
+Add these dependencies to your app's `build.gradle`:
+
+```kotlin
+dependencies {
+    implementation("com.tapmind:tapmindsdk-adapter-admob:1.4.2.1.0")
+    implementation("com.vungle:vungle-ads:7.7.9")
+}
+```
+
+Add the Liftoff App ID provided by your account manager inside `<application>` in `AndroidManifest.xml`:
+
+```xml AndroidManifest.xml
+<meta-data
+    android:name="tapmind.sdk.liftoff.key"
+    android:value="Liftoff App ID provided by your account manager" />
+```
+
+## Configure mediation
+
+1. Follow [AdMob Mediation Integration Setup](/v4/reference/mediation-integration-setup/admob).
+2. Get the class names from the [Class & Network Key Registry](/v4/reference/class-network-key-registry).
+3. Turn off Liftoff as an ad source in AdMob, for both bidding and waterfall.
+4. Use the live AdMob App ID for your app, not Google's test App ID.
+
+{/* Hidden until Liftoff supports these platforms. To restore, add them back as tabs next to AdMob.
+
+<Tab title="Google Ad Manager">
+
+Liftoff is **not yet supported** with Google Ad Manager. The steps below set up TapMind without Liftoff.
+
+**Configure mediation**
+
+1. Follow [Google Ad Manager Mediation Integration Setup](/v4/reference/mediation-integration-setup/google-ad-manager).
+2. Get the class names from the [Class & Network Key Registry](/v4/reference/class-network-key-registry).
+3. Your Google Ad Manager App ID must be in your app's manifest.
+
+</Tab>
+<Tab title="AppLovin MAX">
+
+Liftoff is **not yet supported** with AppLovin MAX. The steps below set up TapMind without Liftoff.
+
+**Configure mediation**
+
+1. Follow [AppLovin MAX Mediation Integration Setup](/v4/reference/mediation-integration-setup/applovin-max).
+2. Get the class names from the [Class & Network Key Registry](/v4/reference/class-network-key-registry).
+3. Your `applovin.sdk.key` must be in your app's manifest.
+
+</Tab>
+<Tab title="Unity LevelPlay">
+
+Liftoff is **not yet supported** with Unity LevelPlay. The steps below set up TapMind without Liftoff.
+
+**Configure mediation**
+
+1. Follow [Unity LevelPlay Mediation Integration Setup](/v4/reference/mediation-integration-setup/levelplay).
+2. Get the network key from the [Class & Network Key Registry](/v4/reference/class-network-key-registry).
+3. No extra manifest key is required.
+
+</Tab>
+*/}
+
+## Verify integration
+
+1. Check the TapMind SDK version your build resolves. It must match the [compatibility matrix](#compatibility-matrix).
+
+   ```bash
+   ./gradlew :app:dependencyInsight \
+     --dependency com.tapmind:tapmindsdk \
+     --configuration releaseRuntimeClasspath
+   ```
+
+2. Run a debug build. TapMind test mode is on automatically in debug builds.
+3. Request each ad format you use through your mediation SDK.
+4. Confirm a TapMind ad fills. Check logs for the tag `TapMindSDK`.
+5. Ask your account manager to confirm that Liftoff participates.
+6. Build in release mode for production. Test mode is off and live ads serve.
+
+## Troubleshooting
+
+### Liftoff is not bidding
+
+* Your account manager has turned on Liftoff for your app.
+* The resolved TapMind SDK version matches the [compatibility matrix](#compatibility-matrix).
+* `com.vungle:vungle-ads:7.7.9` is in your app dependencies.
+* The manifest key is spelled exactly `tapmind.sdk.liftoff.key` and holds the Liftoff App ID provided by your account manager.
+
+### No TapMind ad fills
+
+* Confirm the class names in the [Class & Network Key Registry](/v4/reference/class-network-key-registry).
+* Confirm `placementName`, `placementcode`, and eCPM with your account manager.
+* See [Troubleshooting](/v4/reference/troubleshooting) for common symptoms and escalation steps.

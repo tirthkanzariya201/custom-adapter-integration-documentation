@@ -5,13 +5,21 @@
  * navigations and React re-renders.
  */
 (function () {
+  var VERSION = (location.pathname.match(/^\/v[0-9]+/) || ['/v4'])[0];
   var INDEX_HREF = '/mediation-adapter-gma-sdk/android/admob/index';
   var LIFTOFF_PATH = '/mediation-adapter-gma-sdk/android/admob/liftoff';
   var ACTIVE = 'text-[var(--color-primary)] nav-active';
   var INACTIVE = 'text-[var(--color-text-tertiary)] hover:text-[var(--color-text-primary)]';
   var scheduled = false;
 
+  function syncVersion() {
+    VERSION = (location.pathname.match(/^\/v[0-9]+/) || ['/v4'])[0];
+    INDEX_HREF = VERSION + '/mediation-adapter-gma-sdk/android/admob/index';
+    LIFTOFF_PATH = VERSION + '/mediation-adapter-gma-sdk/android/admob/liftoff';
+  }
+
   function isLiftoff() {
+    syncVersion();
     return location.pathname === LIFTOFF_PATH;
   }
 
@@ -75,3 +83,4 @@
     });
   }
 })();
+

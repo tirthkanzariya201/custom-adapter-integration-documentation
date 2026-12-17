@@ -7,7 +7,7 @@ const { REGISTRY } = require('./gma/class-registry');
 const { MEDIATION_DISPLAY_TITLES } = require('./gma/doc-constants');
 
 const rootDir = path.resolve(__dirname, '..');
-const outPath = path.join(rootDir, 'reference', 'class-network-key-registry.mdx');
+const outPath = path.join(rootDir, 'v4', 'reference', 'class-network-key-registry.mdx');
 
 const GMA_MEDIATIONS = ['admob', 'google-ad-manager', 'applovin-max', 'levelplay'];
 const NEXTGEN_MEDIATIONS = ['admob', 'google-ad-manager', 'applovin-max', 'levelplay'];
@@ -129,7 +129,7 @@ Every integration page references class names and network keys. This page is the
 
 1. Find your SDK product, framework, and mediation partner in the tables below.
 2. Copy the class name (or network key for LevelPlay) **exactly** into your mediation dashboard. Long class names wrap in the table - click a class name to select the full string, then copy.
-3. If ads fail in release builds, see [Troubleshooting](/reference/troubleshooting) - consumer ProGuard rules ship in the published AARs.
+3. If ads fail in release builds, see [Troubleshooting](/v4/reference/troubleshooting) - consumer ProGuard rules ship in the published AARs.
 
 ## Mediation Adapters (GMA SDK)
 

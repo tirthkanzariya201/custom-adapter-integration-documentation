@@ -1,0 +1,178 @@
+---
+title: Changelog - AdMob - Native Android
+description: >-
+  Track every release of the TapMind AdMob native Android mediation adapter,
+  from version 2.1.11 through 1.4.2.0.0, with added, changed, and fixed notes.
+---
+
+<Update label="December 10, 2026">
+
+<p className="cl-version" id="version-14200">1.4.2.0.0</p>
+
+Includes TapMind SDK [4.2.0](/v3/changelog/sdk/gma-mediation-android#version-420).
+
+<p className="cl-kind cl-added">Added</p>
+
+- Adds LiftOFF as a demand partner, with streaming ad requests and partner selection based on CPM.
+
+</Update>
+
+<Update label="November 5, 2026">
+
+<p className="cl-version" id="version-14010">1.4.0.1.0</p>
+
+Includes TapMind SDK [4.0.1](/v3/changelog/sdk/gma-mediation-android#version-401). Requires Google Mobile Ads SDK 25.0.0 or higher.
+
+<p className="cl-kind cl-changed">Action required</p>
+
+- Replace the dependency. Remove these lines:
+
+```
+io.github.tapmind-tech:customadapter-admob
+io.github.tapmind-tech:tapmindsdk
+```
+
+- Add:
+
+```
+implementation("com.tapmind:tapmindsdk-adapter-admob:1.4.0.1.0")
+```
+
+- Update every TapMind custom event in AdMob. Its Parameter field must now include your placement code, placement name, app ID and publisher ID. Your TapMind account manager provides these values. Ad requests fail if the placement code is missing. Example:
+
+```
+{"appId": 12345, "publisherId": 678, "placementName": "Home banner", "placementCode": "abc123"}
+```
+
+- If your code reads TapMind's `BuildConfig`, import `com.tapmind.sdk.BuildConfig` instead of `com.tapminds.BuildConfig`.
+
+<p className="cl-kind cl-added">Added</p>
+
+- Consent: TapMind reads and honors the TCF, GPP and US Privacy signals saved by your consent tool (CMP), and your AdMob privacy settings.
+- Remote pause: TapMind can pause its own ads for your whole app, or for one placement, without an app update. While paused, TapMind ads are not served and AdMob moves on to your next ad source.
+- Ads that are loaded but never shown are released automatically, which reduces memory use.
+
+<p className="cl-kind cl-changed">Changed</p>
+
+- TapMind now serves ads on Android 7.0 (API 24) and higher. You do not need to change your app's minSdk. On phones below Android 7.0, AdMob fills from your other ad sources.
+- Updated libraries that come with the SDK: Retrofit 2.11.0 to 3.0.0, and Gson 2.13.1 to 2.14.0. If your app also uses either library, check that it works with the new version.
+
+<p className="cl-kind cl-fixed">Fixed</p>
+
+- TapMind no longer overwrites the ad request settings your app gives Google, such as child-directed and under-age-of-consent tags, the ad content rating limit and test devices.
+- When several ads were requested at the same time, an ad loaded for one ad format could be served to a request for another format. Each request now gets the ad that matches it.
+- Ad callbacks that were missing are now delivered.
+- Rewarded ads: the reward was granted as soon as the ad was shown, even if the user closed it early. It is now granted only after the video is completed. The impression is still reported when the ad is shown.
+- Native ads: clicks and audio mute/unmute did not work. Both now work. The AdChoices icon is also fixed.
+- Banner and native ads no longer load for screens that are already closed.
+
+</Update>
+
+<Update label="October 31, 2026">
+
+<p className="cl-version" id="version-306">3.0.6</p>
+
+Linked to core SDK version: [v3.0.7](/v3/changelog/sdk/gma-mediation-android#version-307)
+
+<p className="cl-kind cl-fixed">Fixed</p>
+
+- Fixed a race condition from concurrent operations.
+- Updated payload handling to use local, ad-instance storage.
+
+<p className="cl-kind cl-added">Added</p>
+
+- Added validation for ad format mismatches.
+
+</Update>
+
+<Update label="August 28, 2026">
+
+<p className="cl-version" id="version-304">3.0.4</p>
+
+Linked to core SDK version: [v3.0.5](/v3/changelog/sdk/gma-mediation-android#version-305)
+
+<p className="cl-kind cl-fixed">Fixed</p>
+
+- Fixed late rewarded-ad callbacks.
+
+</Update>
+
+<Update label="July 30, 2026">
+
+<p className="cl-version" id="version-302">3.0.2</p>
+
+Linked to core SDK version: [v3.0.3](/v3/changelog/sdk/gma-mediation-android#version-303)
+
+<p className="cl-kind cl-added">Added</p>
+
+- Added banner ad refresh.
+
+</Update>
+
+<Update label="July 28, 2026">
+
+<p className="cl-version" id="version-301">3.0.1</p>
+
+Linked to core SDK version: [v3.0.2](/v3/changelog/sdk/gma-mediation-android#version-302)
+
+<p className="cl-kind cl-added">Added</p>
+
+- Added App Open ad type support.
+
+</Update>
+
+<Update label="July 23, 2026">
+
+<p className="cl-version" id="version-300">3.0.0</p>
+
+Linked to core SDK version: [v3.0.0](/v3/changelog/sdk/gma-mediation-android#version-300)
+
+<p className="cl-kind cl-changed">Changed</p>
+
+- Updated Adapter classname to `com.tapmind.mediation.TapMindAdmobAdapter`.
+
+</Update>
+
+<Update label="June 30, 2026">
+
+<p className="cl-version" id="version-2114">2.1.14</p>
+
+Linked to core SDK version: [v2.0.23](/v3/changelog/sdk/gma-mediation-android#version-2023)
+
+<p className="cl-kind cl-fixed">Fixed</p>
+
+- Fixed multiple ads showing at the same time.
+
+</Update>
+
+<Update label="June 21, 2026">
+
+<p className="cl-version" id="version-2113">2.1.13</p>
+
+Linked to core SDK version: [v2.0.22](/v3/changelog/sdk/gma-mediation-android#version-2022)
+
+<p className="cl-kind cl-changed">Changed</p>
+
+- Removed Tapmind SDK logs.
+
+</Update>
+
+<Update label="June 12, 2026">
+
+<p className="cl-version" id="version-2112">2.1.12</p>
+
+Linked to core SDK version: [v2.0.15](/v3/changelog/sdk/gma-mediation-android#version-2015)
+
+<p className="cl-kind cl-added">Added</p>
+
+- Added an ad timeout that returns no-fill.
+
+</Update>
+
+<Update label="June 11, 2026">
+
+<p className="cl-version" id="version-2111">2.1.11</p>
+
+Linked to core SDK version: [v2.0.14](/v3/changelog/sdk/gma-mediation-android#version-2014)
+
+</Update>
