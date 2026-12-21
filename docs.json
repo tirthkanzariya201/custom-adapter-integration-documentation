@@ -86,7 +86,7 @@
     },
     {
       "source": "/",
-      "destination": "/v4/guides/introduction",
+      "destination": "/v3/guides/introduction",
       "permanent": false
     },
     {
