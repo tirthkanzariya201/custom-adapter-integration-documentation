@@ -28,7 +28,7 @@
   },
   "mediation-adapter-gma-next-gen-sdk": {
     "native-android": {
-      "admob": "41.4.1.0.0",
+      "admob": "41.4.2.3.0",
       "google-ad-manager": "42.4.1.0.0",
       "applovin-max": "43.4.1.0.0",
       "levelplay": "44.4.1.0.0"
