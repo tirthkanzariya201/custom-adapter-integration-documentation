@@ -1,9 +1,22 @@
 ---
 title: Changelog - Google Ad Manager - Native Android (GMA Next-Gen)
 description: >-
-  Track the Google Ad Manager Native Android Next-Gen GMA adapter release 42.4.1.0.0, including version numbers, linked core SDK versions, and recent changes.
+  Track the Google Ad Manager Native Android Next-Gen GMA adapter releases 42.4.1.0.0 through 42.4.2.3.0, including version numbers, linked core SDK versions, and recent changes.
 ---
 
+<Update label="December 22, 2026">
+
+<p className="cl-version" id="version-424230">42.4.2.3.0</p>
+
+Includes TapMind SDK [4.2.3](/v4/changelog/sdk/gma-mediation-android#version-423).
+
+<p className="cl-kind cl-fixed">Fixed</p>
+
+- This adapter now uses TapMind SDK 4.2.3.
+- Apps on Android Gradle Plugin 8.x with compileSdk 35 or 36, including Jetpack Compose apps, can build without AAR metadata errors.
+- Apps that use only the GMA Next-Gen SDK can initialize TapMind. Startup is no longer blocked when the legacy Google Mobile Ads adapter class is not present.
+
+</Update>
 
 <Update label="December 11, 2026">
 
