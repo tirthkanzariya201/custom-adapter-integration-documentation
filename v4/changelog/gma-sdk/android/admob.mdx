@@ -64,7 +64,7 @@ implementation("com.tapmind:tapmindsdk-adapter-admob:1.4.0.1.0")
 - Update every TapMind custom event in AdMob. Its Parameter field must now include your placement code, placement name, app ID and publisher ID. Your TapMind account manager provides these values. Ad requests fail if the placement code is missing. Example:
 
 ```
-{"appId": 12345, "publisherId": 678, "placementName": "Home banner", "placementCode": "abc123"}
+{"appId": 12345, "publisherId": 678, "placementName": "Home banner", "placementcode": "abc123"}
 ```
 
 - If your code reads TapMind's `BuildConfig`, import `com.tapmind.sdk.BuildConfig` instead of `com.tapminds.BuildConfig`.
