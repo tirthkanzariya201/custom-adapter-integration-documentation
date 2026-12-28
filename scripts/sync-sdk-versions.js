@@ -207,7 +207,29 @@ function syncGoogleDeps() {
   track(matrixRel, writeIfChanged(matrixRel, matrix, prevMatrix));
 }
 
+function syncLiftoff() {
+  const rel = 'demand/liftoff.mdx';
+  const version = versions['mediation-adapter-gma-sdk']['native-android'].admob;
+  const prev = read(rel);
+  let next = mustReplace(
+    rel,
+    prev,
+    /(com\.tapmind:tapmindsdk-adapter-admob:)[^"]+/,
+    `$1${version}`,
+    'Liftoff AdMob adapter dependency',
+  );
+  next = mustReplace(
+    rel,
+    next,
+    /(\| AdMob \| )[0-9.]+( \|)/,
+    `$1${version}$2`,
+    'Liftoff adapter version',
+  );
+  track(rel, writeIfChanged(rel, next, prev));
+}
+
 syncAndroid('mediation-adapter-gma-sdk', 'native-android');
+syncLiftoff();
 syncIos('mediation-adapter-gma-sdk');
 syncFlutter('mediation-adapter-gma-sdk');
 syncReactNative('mediation-adapter-gma-sdk');
