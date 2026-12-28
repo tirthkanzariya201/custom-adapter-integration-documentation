@@ -1,160 +1,85 @@
 ---
 title: Compatibility Matrix
 description: >-
-  Find the minimum and recommended versions for Android and iOS across Native,
-  Flutter, Unity, React Native, Cocos, Cocos2dx, and Capacitor, plus mediation
+  Find the Android build requirements, mediation SDK versions and adapter
+  versions for Native Android (GMA SDK and GMA Next-Gen SDK), plus the Unity
+  requirements for the GMA SDK
 ---
 
-## Mediation Adapters (GMA SDK)
+## Native Android
 
-### Core Development Stack
+This applies to AdMob, Google Ad Manager, AppLovin MAX and LevelPlay, on both the GMA SDK and the GMA Next-Gen SDK.
 
-| Field | Requirement |
-|-------|-------------|
-| Development Framework / Engine | Native, Flutter, Unity, React Native, Cocos, Cocos2dx, and Capacitor are all supported. |
-| Framework Version | See per-framework table below. |
-| Primary Language (Android) | Java or Kotlin, both supported. |
-| Kotlin/Java Version (Android) | Kotlin 2.1.0 or higher. Java 1.8 or higher. |
-| Primary Language (iOS) | Swift or Objective-C, both supported. |
+### Android requirements
 
-| Framework | Framework Version |
-|-----------|-------------------|
-| Flutter | Dart SDK 3.6.0 or higher, Flutter SDK 3.27.0 or higher. |
-| Unity | Unity 2019.4 and above. |
-| React Native | 0.76.x or higher. |
-| Cocos | Cocos Creator 3.8.0 or later. |
-| Cocos2dx | Cocos2d-x 4.0 or higher. |
-| Capacitor | Capacitor 8.0.0 or higher. |
+| Requirement | GMA SDK | GMA Next-Gen SDK |
+|-------------|---------|------------------|
+| Minimum SDK version (`minSdkVersion`) | 24 | 24 |
+| Compile SDK version (`compileSdkVersion`) | 35 minimum, 36 recommended | 35 minimum, 36 recommended |
+| Android Gradle Plugin (AGP) | 8.6 minimum, 8.9.1 or higher for `compileSdkVersion` 36 | 8.6 minimum, 8.9.1 or higher for `compileSdkVersion` 36 |
+| Gradle | 8.7 minimum, 8.11.1 or higher for AGP 8.9.1 | 8.7 minimum, 8.11.1 or higher for AGP 8.9.1 |
+| JDK | 17 or higher | 17 or higher |
+| Java | 1.8 or higher | 1.8 or higher |
+| Kotlin | 2.1.0 or higher | 2.1.0 or higher |
+| Google Play services | Required on the device | Required on the device |
 
-### Android Build Specifics
+Google Play requires apps to target API 36. An app that targets 36 must also compile with 36, which needs AGP 8.9.1 or higher.
 
-| Field | Requirement |
-|-------|-------------|
-| Minimum SDK Version (minSdkVersion) | 24 or higher |
-| Compile SDK Version (compileSdkVersion) | 35 or higher (36 recommended) |
-| Target SDK Version (targetSdkVersion) | 36 or higher |
-| Gradle Version | 8.7 or higher |
-| Android Gradle Plugin (AGP) Version | 8.6 or higher |
+Use either the GMA SDK adapters or the GMA Next-Gen SDK adapters, never both in one app. The build fails with duplicate classes.
 
-If you use the Jetpack Compose library, these Android build specifics apply.
+### Apps that use Jetpack Compose
 
-| Field | Requirement |
-|-------|-------------|
-| Minimum SDK Version (minSdkVersion) | 24 or higher |
-| Compile SDK Version (compileSdkVersion) | 37 or higher |
-| Target SDK Version (targetSdkVersion) | 36 or higher |
-| Gradle wrapper | 9.3.1 or higher |
-| Android Gradle Plugin (AGP) Version | 9.1.0 or higher |
+Some adapters bring AndroidX Lifecycle 2.11.0, which with Compose needs the following.
 
-### iOS Build Specifics
+| Requirement | Value |
+|-------------|-------|
+| Compile SDK version (`compileSdkVersion`) | 37 or higher |
+| Android Gradle Plugin (AGP) | 9.1.0 or higher |
+| Gradle | 9.3.1 or higher |
 
-| Field | Requirement |
-|-------|-------------|
-| Minimum Deployment Target | See per-framework table below. |
-| Xcode Version Used | 26.0 or higher |
-| Dependency Manager | See table below. |
+This does not apply to Next-Gen AdMob 41.4.2.3.0 and later, or Next-Gen Google Ad Manager 42.4.2.3.0 and later.
 
-| Framework | Minimum iOS Deployment Target |
-|-----------|-------------------------------|
-| Native | 13.0 |
-| Unity | 12.0 |
-| Flutter | 15.0 |
-| React Native | 15.0 |
-| Cocos | 18.0 |
-| Cocos2dx | 15.0 |
-| Capacitor | 15.0 |
+### Mediation versions
 
-| Dependency Manager | Requirement |
-|--------------------|-------------|
-| CocoaPods | Supported, no additional constraints. |
-| Swift Package Manager (SPM) | Supported. Google Mobile Ads SDK version must be 12.14.0 or higher and below 14.0.0 (all of 13.x is supported). |
+| Mediation platform | GMA SDK: minimum mediation SDK | GMA SDK: adapter version | GMA Next-Gen SDK: minimum mediation SDK | GMA Next-Gen SDK: adapter version |
+|--------------------|--------------------------------|--------------------------|-----------------------------------------|-----------------------------------|
+| AdMob | 25.5.0 | 1.4.2.1.0 | GMA Next-Gen SDK 1.6.0 | 41.4.2.3.0 |
+| Google Ad Manager | 25.0.0 | 3.4.0.1.0 | GMA Next-Gen SDK 1.6.0 | 42.4.2.3.0 |
+| AppLovin MAX | 13.6.4 | 5.4.1.0.1 | GMA Next-Gen SDK 1.6.0 and AppLovin MAX 13.6.4 | 43.4.1.0.0 |
+| LevelPlay | 9.3.0 | 7.4.1.0.0 | GMA Next-Gen SDK 1.6.0 and LevelPlay 9.3.0 | 44.4.1.0.0 |
 
-### Current Monetization & Mediation Stack
-
-| Field | Requirement |
-|-------|-------------|
-| Primary Mediation Platform | Determines which row below applies: AdMob, Google Ad Manager, AppLovin MAX, LevelPlay, or TopOn. |
-| Mediation SDK Version | See table below. |
-| GMA SDK Version | See GMA SDK Version table below. |
-
-| Mediation Platform | Mediation SDK Version Required |
-|--------------------|--------------------------------|
-| AdMob | 25.0.0 or higher |
-| Google Ad Manager | 25.0.0 or higher |
-| AppLovin MAX | 13.6.1 or higher |
-| LevelPlay | 9.3.0 or higher |
-| TopOn SecMTP (`com.secmtp.sdk.*`) | Min 6.5.16, Max 6.6.50 |
-| TopOn AnyThink (`com.anythink.*`) | Min 6.4.39, Max 6.5.10 |
-
-| Framework | GMA SDK Version (Android) | GMA SDK Version (iOS) |
-|-----------|---------------------------|------------------------|
-| Native | 25.0.0 or higher | 12.14.0 or higher and below 14.0.0 (all of 13.x is supported). |
-| Flutter | 8.0.0 or higher | 7.0.0 or higher |
-| Unity | 11.0.0 or higher | 10.3.0 or higher |
-| React Native | 16.1.0 or higher | 16.0.3 or higher |
-| Cocos | 25.0.0 or higher (native GMA, not plugin version) | 12.14.0 or higher and below 14.0.0 (native GMA) |
-| Cocos2dx | play-services-ads 25.0.0 or higher | Google-Mobile-Ads-SDK 13.5.0 or higher |
-| Capacitor | 8.1.0 or higher (`@capacitor-community/admob`) | 8.1.0 or higher (`@capacitor-community/admob`) |
+These are the versions the adapters are built against.
 
 ### Additional manifest setup
 
-| Mediation Platform | Also required in your app |
+| Mediation platform | Also required in your app |
 |--------------------|---------------------------|
-| AdMob | Confirm the AdMob App ID in the app is the live App ID from the AdMob Console. Whose package name you shared with us. Do not use Google's test/sample App ID (`ca-app-pub-3940256099942544~…`). That will fail integration and no request will reach TapMind. |
+| AdMob | Confirm the AdMob App ID in your app is the live App ID from the AdMob Console for the package name you shared with us. Do not use Google's test or sample App ID (`ca-app-pub-3940256099942544~…`). That fails integration and no request reaches TapMind. |
 | Google Ad Manager | Your Google Ad Manager app ID present in your app's manifest. |
-| AppLovin MAX | Your applovin.sdk.key present in your app's manifest. |
+| AppLovin MAX | Your `applovin.sdk.key` present in your app's manifest. |
 | LevelPlay | No manifest key required. |
-| TopOn | Sample app-ID key set: `com.google.android.gms.ads.APPLICATION_ID` in `AndroidManifest.xml`. |
 
-## Mediation Adapters (GMA Next-Gen SDK)
+### Libraries TapMind adds to your app
 
-### Core Development Stack
+* Gson
+* Retrofit
+* OkHttp logging interceptor
+* Kotlin standard library
+* WorkManager
+* Lifecycle Process
+* AppCompat
+* Material
 
-| Field | Requirement |
-|-------|-------------|
-| Development Framework / Engine | Native Android, Flutter Android, and Unity Android are supported. |
-| Framework Version | See per-framework table below. |
-| Primary Language (Android) | Java or Kotlin, both supported. |
-| Kotlin/Java Version (Android) | Kotlin 2.1.0 or higher. Java 1.8 or higher. |
+## Unity
 
-| Framework | Framework Version |
-|-----------|-------------------|
-| Flutter | Dart SDK 3.6.0 or higher, Flutter SDK 3.27.0 or higher. |
-| Unity | Unity 2019.4 and above. |
+This applies to AdMob and AppLovin MAX with the GMA SDK only.
 
-### Android Build Specifics
-
-| Field | Requirement |
-|-------|-------------|
-| Minimum SDK Version (minSdkVersion) | 24 or higher |
-| Compile SDK Version (compileSdkVersion) | 36 or higher |
-| Target SDK Version (targetSdkVersion) | 36 or higher |
-| Gradle Version | 8.7 or higher |
-| Android Gradle Plugin (AGP) Version | 8.6 or higher |
-
-If you use the Jetpack Compose library, these Android build specifics apply.
-
-| Field | Requirement |
-|-------|-------------|
-| Minimum SDK Version (minSdkVersion) | 24 or higher |
-| Compile SDK Version (compileSdkVersion) | 37 or higher |
-| Target SDK Version (targetSdkVersion) | 36 or higher |
-| Gradle wrapper | 9.3.1 or higher |
-| Android Gradle Plugin (AGP) Version | 9.1.0 or higher |
-
-### Current Monetization & Mediation Stack
-
-| Field | Requirement |
-|-------|-------------|
-| Primary Mediation Platform | Determines which row below applies: AdMob, Google Ad Manager, AppLovin MAX (Native Android only), or LevelPlay (Native Android and Unity Android). |
-| Mediation SDK Version | See table below. |
-| GMA SDK Version | GMA Next-Gen SDK 1.6.0 or higher |
-
-| Mediation Platform | Mediation SDK Version Required |
-|--------------------|--------------------------------|
-| AdMob | 25.0.0 or higher |
-| Google Ad Manager | 25.0.0 or higher |
-| AppLovin MAX (Native Android only) | 13.6.1 or higher |
-| LevelPlay (Native Android and Unity Android) | 9.3.0 or higher |
-
-Contact your account manager if you need confirmation for a specific package version before upgrading.
+| Requirement | Value |
+|-------------|-------|
+| Android SDK | The v4 SDK, with the same Android requirements as the native GMA SDK above. |
+| Android Gradle Plugin | Android builds need Android Gradle Plugin 8.6 or higher. Unity 6000.0.45f1 and later 6000.0 releases include it. To compile with API 36, use 6000.0.61f1 or later. |
+| iOS SDK | On iOS, the Unity package installs the 3.x iOS SDK. |
+| Minimum iOS deployment target | 13.0 |
+| Xcode | 26.0 or higher |
+| Dependency manager | CocoaPods |
+| GMA Unity plugin | Must be imported. |
