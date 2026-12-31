@@ -24,9 +24,20 @@ In Unity Package Manager → Add package from git URL:
 https://github.com/tapmind-tech/TapMind-CA-Applovin-Unity.git
 ```
 
-TapMind's Unity package uses a post-processing script that automatically adds the native Android and iOS dependencies during the Unity build. Git tag-based pinning is not used - add the package from the repository URL above.
+TapMind's Unity package uses a post-processing script that automatically adds the native Android and iOS dependencies during the Unity build. This installs the latest version. To stay on one version, add its tag to the end of the URL, for example #4.1.0.
 
 Import the GMA Unity plugin and set AdMob app IDs under Assets → Google Mobile Ads → Settings.
+
+### Set up iOS (Swift Package Manager)
+
+*Performed by: Developer*
+
+1. If your project has both Google's and Unity's External Dependency Manager, go to Assets → External Dependency Manager and select Change To Unity's EDM.
+2. Go to Edit → Project Settings → External Dependency Manager → iOS Resolver and check that **Swift Package Manager Integration** is on. It is on by default.
+3. Build the iOS project into a new, empty folder.
+4. Open Unity-iPhone.xcworkspace in Xcode. Xcode downloads the TapMind packages from GitHub.
+5. You do not need to add the `-ObjC` linker flag. The TapMind package adds it.
+6. If the Unity Console shows an error that starts with `[TapMind] The TapMind iOS adapter was not added to the Xcode project`, repeat steps 1 to 3.
 
 App ID Configuration:
 Ensure the App ID used in the application matches the App ID configured for TapMind in the AppLovin MAX mediation/waterfall. Using a different App ID may prevent the TapMind SDK from initializing correctly.
@@ -38,6 +49,14 @@ Ensure the App ID used in the application matches the App ID configured for TapM
 Refer [AppLovin MAX Mediation Integration Setup](/v3/reference/mediation-integration-setup/applovin-max) for the integration.
 
 Refer [Class & Network Key Registry](/v3/reference/class-network-key-registry) for the classnames.
+
+### Upgrade from 4.0.0 or lower (iOS)
+
+1. Update the TapMind package in Unity Package Manager.
+2. Remove `TapMindALAdapter` from your Podfile if you added it yourself.
+3. Follow [Set up iOS (Swift Package Manager)](#set-up-ios-swift-package-manager) above.
+4. In MAX, create a second custom network with the iOS class `TapMindApplovinAdapter`, and enable it on your iOS ad units.
+5. Keep the old custom network until most users have the new app version. Earlier app versions only contain the old class, `TapMindMediationAdapterApplovin`.
 
 ## Verify integration
 
@@ -58,6 +77,6 @@ Release build QA: There is currently no documented release-safe test path to val
 
 *Performed by: Developer*
 
-Before diving into logs, confirm adapter class names and the LevelPlay network key against the [Class & Network Key Registry](/v3/reference/class-network-key-registry), placementName, placementcode and eCPM/rate with your account manager.
+Before diving into logs, confirm adapter class names against the [Class & Network Key Registry](/v3/reference/class-network-key-registry), placementName, placementcode and eCPM/rate with your account manager.
 
 See [Troubleshooting](/v3/reference/troubleshooting) for common symptoms, mediation-specific fixes, release vs debug guidance, and escalation steps. Partner-specific verification steps are under Verify integration above.

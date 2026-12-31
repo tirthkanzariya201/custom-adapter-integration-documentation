@@ -1,9 +1,29 @@
 ---
 title: Changelog - AppLovin MAX - Unity
 description: >-
-  AppLovin MAX Unity changelog covering version 3.0.1 and earlier releases,
-  including the build against TapMind SDK 3.0.7.
+  AppLovin MAX Unity changelog covering version 3.0.5 and earlier releases,
+  including the iOS Swift Package Manager update and TapMind iOS SDK 3.1.1.
 ---
+
+<Update label="December 31, 2026">
+
+<p className="cl-version" id="version-305">3.0.5</p>
+
+Linked to core SDK version: [v3.1.1](/v3/changelog/sdk/gma-mediation-ios#version-311)
+
+<p className="cl-kind cl-changed">Changed</p>
+
+- iOS now installs the TapMind adapter through Swift Package Manager. The CocoaPods dependency on `TapMindALAdapter` is removed.
+- Updated the iOS adapter from 2.1.13 to 3.0.5. This release uses TapMind iOS SDK 3.1.1.
+- Breaking for iOS: the adapter class name is now `TapMindApplovinAdapter`. It was `TapMindMediationAdapterApplovin`. In the AppLovin MAX dashboard, update the iOS adapter class name on the TapMind custom network.
+- Breaking for iOS: iOS builds now need all of the following:
+  - Target minimum iOS version 15.0 or higher in Player Settings.
+  - Unity 2021.3 or higher.
+  - AppLovin MAX Unity plugin 8.6.6 or higher.
+  - External Dependency Manager with Swift Package Manager turned on: `com.google.external-dependency-manager` 1.2.189 or higher, or `com.unity.external-dependency-manager` 2.1.0 or higher.
+  - The `-ObjC` linker flag on the Xcode project. The iOS build adds this flag.
+
+</Update>
 
 <Update label="December 11, 2026">
 

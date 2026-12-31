@@ -78,6 +78,8 @@ The problems below are specific to how each mediation platform is configured. Fi
 | TapMind never appears in MAX | Custom Network created but not enabled on the ad unit | MAX → Mediation → Ad Units → your unit → enable TapMind |
 | "Adapter not found" / no fill | Wrong Android or iOS Class in the Custom Network, or network type not set to SDK | Verify both the Android Class and iOS Class exactly; Network type must be SDK |
 | Can't tell whether the adapter loaded | n/a | Run the MAX Mediation Debugger in a debug build to confirm the TapMind adapter loads and view its status |
+| iOS log shows CFG-021: No placement found | Custom Parameters are empty or have no `placementName` | Add `{"placementName":"YOUR_PLACEMENT_NAME"}` to the TapMind line item |
+| TapMind stopped on iOS after updating to Unity package 4.1.0 | The custom network still uses the old iOS class | Use `TapMindApplovinAdapter` |
 
 > Verify: confirm the MAX Mediation Debugger surfaces custom-network adapters as described in your setup.
 
