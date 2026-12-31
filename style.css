@@ -577,7 +577,8 @@ article > header {
 }
 
 article > header > div.text-theme-text-secondary,
-article > header > div.text-theme-text-secondary p {
+article > header > div.text-theme-text-secondary p,
+article > header > p.text-theme-text-secondary {
   font-family: var(--font-sans, var(--font-primary, "Inter")), sans-serif !important;
   font-size: 13px !important;
   font-weight: 300 !important;
@@ -586,7 +587,8 @@ article > header > div.text-theme-text-secondary p {
   color: var(--color-text-secondary, #64748b) !important;
 }
 
-article > header > div.text-theme-text-secondary {
+article > header > div.text-theme-text-secondary,
+article > header > p.text-theme-text-secondary {
   margin-top: 0.3rem !important;
 }
 

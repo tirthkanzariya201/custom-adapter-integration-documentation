@@ -181,30 +181,59 @@ function syncGoogleDeps() {
     );
   }
 
-  const matrixRel = 'reference/compatibility-matrix.mdx';
-  let matrix = read(matrixRel);
-  const prevMatrix = matrix;
-  matrix = matrix.replace(
-    /(\| Native \| \*\*)[0-9.]+(\*\* or higher \| \*\*12\.14\.0)/,
-    `$1${gma}$2`,
-  );
-  matrix = matrix.replace(
-    /(\| AdMob \| \*\*)[0-9.]+(\*\* or higher \|)/,
-    `$1${gma}$2`,
-  );
-  matrix = matrix.replace(
-    /(\| Google Ad Manager \| \*\*)[0-9.]+(\*\* or higher \|)/,
-    `$1${gma}$2`,
-  );
-  matrix = matrix.replace(
-    /(GMA Next-Gen SDK \*\*)[0-9.]+(\*\* or higher)/,
-    `$1${nextgen}$2`,
-  );
-  matrix = matrix.replace(
-    /(GMA Next-Gen SDK )[0-9.]+( or higher)/,
-    `$1${nextgen}$2`,
-  );
-  track(matrixRel, writeIfChanged(matrixRel, matrix, prevMatrix));
+  syncCompatibilityMatrix(gma, nextgen);
+}
+
+/**
+ * Update the version cells of the "Mediation versions" table on the v4
+ * Compatibility Matrix. Only the cells that come from sdk-versions.json change:
+ * the adapter versions, the Google Ad Manager GMA SDK minimum (google.gma) and
+ * the GMA Next-Gen SDK number (google.gma-next-gen). Minimums that are written
+ * by hand (AdMob 25.5.0, AppLovin MAX 13.6.4, LevelPlay 9.3.0) are left alone.
+ */
+const MATRIX_REL = 'reference/compatibility-matrix.mdx';
+const MATRIX_TABLE_HEADER = '| Mediation platform | GMA SDK: minimum mediation SDK |';
+const MATRIX_ROWS = {
+  AdMob: 'admob',
+  'Google Ad Manager': 'google-ad-manager',
+  'AppLovin MAX': 'applovin-max',
+  LevelPlay: 'levelplay',
+};
+// Column positions inside a row once split on "|" (index 0 is the row label).
+const COL = { gmaMin: 1, gmaAdapter: 2, nextGenMin: 3, nextGenAdapter: 4 };
+
+function syncCompatibilityMatrix(gma, nextgen) {
+  const prev = read(MATRIX_REL);
+  const lines = prev.split('\n');
+  const header = lines.findIndex((l) => l.startsWith(MATRIX_TABLE_HEADER));
+  if (header < 0) throw new Error(`${MATRIX_REL}: did not find the Mediation versions table`);
+
+  const gmaAdapters = versions['mediation-adapter-gma-sdk']['native-android'];
+  const nextGenAdapters = versions['mediation-adapter-gma-next-gen-sdk']['native-android'];
+  const seen = new Set();
+
+  for (let i = header + 2; i < lines.length && lines[i].startsWith('|'); i++) {
+    const cells = lines[i].split('|').slice(1, -1).map((c) => c.trim());
+    const key = MATRIX_ROWS[cells[0]];
+    if (!key) throw new Error(`${MATRIX_REL}: unexpected row "${cells[0]}" in Mediation versions table`);
+    seen.add(cells[0]);
+
+    cells[COL.gmaAdapter] = gmaAdapters[key];
+    cells[COL.nextGenAdapter] = nextGenAdapters[key];
+    if (key === 'google-ad-manager') cells[COL.gmaMin] = gma;
+    if (!/GMA Next-Gen SDK [0-9.]+/.test(cells[COL.nextGenMin])) {
+      throw new Error(`${MATRIX_REL}: ${cells[0]} has no GMA Next-Gen SDK number`);
+    }
+    cells[COL.nextGenMin] = cells[COL.nextGenMin].replace(
+      /GMA Next-Gen SDK [0-9.]+/,
+      `GMA Next-Gen SDK ${nextgen}`,
+    );
+    lines[i] = `| ${cells.join(' | ')} |`;
+  }
+
+  const missing = Object.keys(MATRIX_ROWS).filter((label) => !seen.has(label));
+  if (missing.length) throw new Error(`${MATRIX_REL}: missing row(s) ${missing.join(', ')}`);
+  track(MATRIX_REL, writeIfChanged(MATRIX_REL, lines.join('\n'), prev));
 }
 
 function syncLiftoff() {
