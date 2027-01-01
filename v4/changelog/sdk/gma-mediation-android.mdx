@@ -1,8 +1,38 @@
 ---
 title: Changelog - Android SDK
 description: >-
-  Track every Android SDK release from 4.0.1 to 4.2.4, with dated entries for added features, changes, and fixes across ad types and mediation.
+  Track every Android SDK release from 4.0.1 to 4.3.0, with dated entries for added features, changes, and fixes across ad types and mediation.
 ---
+
+<Update label="January 1, 2027">
+
+<p className="cl-version" id="version-430">4.3.0</p>
+
+<p className="cl-kind cl-added">Added</p>
+
+- Liftoff demand, using Vungle SDK 7.7.9 as `compileOnly`. Liftoff starts only when config lists the Liftoff partner. The app ID comes from the manifest meta-data `tapmind.sdk.liftoff.key`. If that meta-data is missing, TapMind uses the partner `app_id`.
+- Streaming `/sdk/v1/ad` responses. The SDK reads the response line by line and delivers the first decision before later lines are fully read.
+- CPM-based partner selection. A loaded Google Ad Manager creative can wait for an add-on partner bid. The add-on partner wins only when its CPM is strictly higher.
+- SDK-owned banner auto-refresh, set per placement: enable refresh, refresh time, waterfall retry timeout, max retry count, minimum visibility, and refresh-only tags. Refresh starts after the first impression and stops on no-fill, destroy, or screen close.
+- Banner refresh telemetry, including `banner_refresh_end` events with the cycle number, time since load, and stop reason.
+- Config fields for partners (`pr`), OkHttp timeout `act` (`backend_parent_timeout`, in seconds, default 60), and `report_refresh_impressions_to_host` (`rrith`, default false).
+
+<p className="cl-kind cl-changed">Changed</p>
+
+- Default config fetch timeout (`ift`) is 10 seconds. It was 2 seconds.
+- Default backend ad request timeout (`brt`) is 5 seconds. It was 2 seconds. The config field is now `backend_ad_request_timeout_ms`.
+- After process death, WorkManager telemetry flush restores the adapter version from worker input data, and restores package name, app version, and RAM from the app context.
+- Banner refresh ads are released after stop, fail, destroy, and screen close. Reloading the same placement starts a new refresh session.
+- Coroutine failures in telemetry, session, banner refresh, and adapter init are caught so they do not crash the app.
+
+<p className="cl-kind cl-fixed">Fixed</p>
+
+- After process death, telemetry flush headers no longer send an empty package name or app version. They keep the 5-digit adapter version instead of falling back to the core SDK version.
+- Unsent telemetry events are restored if a flush is cancelled, including a WorkManager cancel.
+- The Google native overlay stays in place when a `NativeAdView` is reused.
+- Banner refresh no longer continues on a destroyed or replaced banner view.
+
+</Update>
 
 <Update label="December 24, 2026">
 
